@@ -660,7 +660,7 @@
           },
           {
             "name": "CCW Mythic Rumble Championship",
-            "championName": "Mythic Rumble Champion",
+            "championName": "CCW Mythic Rumble Champion",
             "picture": "ccw-mythic-rumble.png",
             "card": "lower",
             "prestige": "low",
@@ -1545,7 +1545,7 @@
           },
           {
             "name": "WPW Literary Legends Championship",
-            "championName": "Literary Legend",
+            "championName": "WPW Literary Legends Champion",
             "picture": "wpw-ll.png",
             "card": "lower",
             "prestige": "low",
