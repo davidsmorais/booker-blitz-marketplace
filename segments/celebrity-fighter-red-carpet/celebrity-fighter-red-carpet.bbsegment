@@ -1,0 +1,104 @@
+{
+  "format": "bbsegment",
+  "version": 1,
+  "name": "Celebrity Fighter Red-Carpet",
+  "icon": "camera",
+  "durationMinutes": 10,
+  "location": "outside",
+  "noSides": false,
+  "sideCount": 2,
+  "roleSlots": [
+    {
+      "side": 0,
+      "slot": 0,
+      "role": "speaker"
+    },
+    {
+      "side": 0,
+      "slot": 1,
+      "role": "interrupter"
+    },
+    {
+      "side": 1,
+      "slot": 0,
+      "role": "speaker"
+    }
+  ],
+  "parts": [
+    {
+      "type": "interview",
+      "minutes": 3,
+      "order": 0,
+      "beats": [
+        {
+          "text": "Flashbulbs fire along the velvet rope. A handler taps his watch like a ringside timekeeper, mouthing something about the schedule."
+        }
+      ],
+      "lines": [
+        {
+          "phrase": "The real fight tonight was getting past the bouncer. My trainer says I look incredible, and I agree with him.",
+          "side": 0,
+          "slot": 0,
+          "isInterruption": false,
+          "index": 0
+        },
+        {
+          "phrase": "Boxing, acting, a fragrance line — honestly, the hardest part is choosing which title to wear to dinner.",
+          "side": 0,
+          "slot": 0,
+          "isInterruption": false,
+          "index": 1
+        }
+      ]
+    },
+    {
+      "type": "interruption",
+      "minutes": 3,
+      "order": 1,
+      "targetSide": 0,
+      "lines": [
+        {
+          "phrase": "You walked past the ring without an entrance, without a fight, and without a clue. I came to fix the last one.",
+          "side": 1,
+          "slot": 0,
+          "isInterruption": true,
+          "index": 0
+        }
+      ]
+    },
+    {
+      "type": "confrontation",
+      "minutes": 4,
+      "order": 2,
+      "targetSide": 1,
+      "lines": [
+        {
+          "phrase": "This is a closed set. Nobody cleared you for a single second of airtime.",
+          "side": 0,
+          "slot": 1,
+          "isInterruption": true,
+          "index": 0
+        },
+        {
+          "phrase": "You have a glass jaw and a press pass. Touch gloves with me and the next headline writes itself.",
+          "side": 1,
+          "slot": 0,
+          "isInterruption": false,
+          "index": 1
+        }
+      ],
+      "beats": [
+        {
+          "text": "Security closes in around the celebrity while the wrestler keeps talking over the velvet rope. The handler waves for the cameras to keep rolling.",
+          "actorSide": 1,
+          "targetSide": 0
+        }
+      ]
+    }
+  ],
+  "lines": [],
+  "lineFiles": [
+    "aew-heel-lines.bblines",
+    "tag-team-lines.bblines"
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "format": "bblines",
+  "version": 1,
+  "name": "NJPW Strong Style Lines",
+  "category": "solo",
+  "partTypes": [
+    "promo",
+    "interview"
+  ],
+  "lines": [
+    {
+      "id": "njpw-strong-style-lines-01",
+      "kind": "script",
+      "phrase": "I respect the lineage of this ring, {target}. That is why I will not waste it on a shortcut.",
+      "voice": "dialogue",
+      "isInterruption": false,
+      "actorAnchor": {
+        "side": 0,
+        "slot": 0
+      },
+      "targetAnchor": {
+        "side": 1,
+        "slot": 0
+      }
+    },
+    {
+      "id": "njpw-strong-style-lines-02",
+      "kind": "script",
+      "phrase": "Strong style is not a slogan. It is what is left when the excuses run out.",
+      "voice": "dialogue",
+      "isInterruption": false,
+      "actorAnchor": {
+        "side": 0,
+        "slot": 0
+      }
+    },
+    {
+      "id": "njpw-strong-style-lines-03",
+      "kind": "script",
+      "phrase": "Your spirit is famous, {target}. Let us find out if it survives the fifth round.",
+      "voice": "dialogue",
+      "isInterruption": false,
+      "actorAnchor": {
+        "side": 0,
+        "slot": 0
+      },
+      "targetAnchor": {
+        "side": 1,
+        "slot": 0
+      }
+    },
+    {
+      "id": "njpw-strong-style-lines-04",
+      "kind": "beat",
+      "beatText": "{actor} bows to the ring, then to {target}. \"After the bell, brothers. Before it, nothing.\"",
+      "actorSide": 0,
+      "targetSide": 1
+    }
+  ]
+}

@@ -1,0 +1,64 @@
+{
+  "format": "bblines",
+  "version": 1,
+  "name": "AEW Heel Lines",
+  "category": "solo",
+  "partTypes": [
+    "promo",
+    "confrontation"
+  ],
+  "lines": [
+    {
+      "id": "aew-heel-lines-01",
+      "kind": "script",
+      "phrase": "You call this a locker room? I call it a waiting room. When I walk in, everybody finds their spine or finds the door.",
+      "voice": "dialogue",
+      "isInterruption": false,
+      "actorAnchor": {
+        "side": 0,
+        "slot": 0
+      }
+    },
+    {
+      "id": "aew-heel-lines-02",
+      "kind": "script",
+      "phrase": "{target}, you had a nice little story for six months. I am the ending nobody reschedules.",
+      "voice": "dialogue",
+      "isInterruption": false,
+      "actorAnchor": {
+        "side": 0,
+        "slot": 0
+      },
+      "targetAnchor": {
+        "side": 1,
+        "slot": 0
+      }
+    },
+    {
+      "id": "aew-heel-lines-03",
+      "kind": "script",
+      "phrase": "Hold the applause. I have heard your hometown pop before, and frankly it was louder in my head.",
+      "voice": "dialogue",
+      "isInterruption": true,
+      "actorAnchor": {
+        "side": 0,
+        "slot": 0
+      },
+      "targetAnchor": {
+        "side": 1,
+        "slot": 0
+      }
+    },
+    {
+      "id": "aew-heel-lines-04",
+      "kind": "script",
+      "phrase": "Win, lose, draw? Check the record. The only thing undefeated around here is my confidence.",
+      "voice": "dialogue",
+      "isInterruption": false,
+      "actorAnchor": {
+        "side": 0,
+        "slot": 0
+      }
+    }
+  ]
+}

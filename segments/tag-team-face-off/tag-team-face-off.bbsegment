@@ -1,0 +1,96 @@
+{
+  "format": "bbsegment",
+  "version": 1,
+  "name": "Tag Team Face-Off",
+  "icon": "users",
+  "durationMinutes": 12,
+  "location": "ring",
+  "noSides": false,
+  "sideCount": 2,
+  "roleSlots": [
+    {
+      "side": 0,
+      "slot": 0,
+      "role": "speaker"
+    },
+    {
+      "side": 0,
+      "slot": 1,
+      "role": "muscle"
+    },
+    {
+      "side": 1,
+      "slot": 0,
+      "role": "speaker"
+    },
+    {
+      "side": 1,
+      "slot": 1,
+      "role": "muscle"
+    }
+  ],
+  "parts": [
+    {
+      "type": "promo",
+      "minutes": 4,
+      "order": 0,
+      "targetSide": 1,
+      "lines": [
+        {
+          "phrase": "Two names, one answer. We have ended better title reigns than yours on a quiet Tuesday.",
+          "side": 0,
+          "slot": 0,
+          "isInterruption": false,
+          "index": 0
+        },
+        {
+          "phrase": "You beat me last month, partner was already in the ring shaking your hand. That is the difference.",
+          "side": 0,
+          "slot": 1,
+          "isInterruption": false,
+          "index": 0
+        }
+      ]
+    },
+    {
+      "type": "confrontation",
+      "minutes": 4,
+      "order": 1,
+      "targetSide": 0,
+      "lines": [
+        {
+          "phrase": "Chemistry is a polite word for luck. We do not need luck, and we brought receipts.",
+          "side": 1,
+          "slot": 0,
+          "isInterruption": false,
+          "index": 0
+        },
+        {
+          "phrase": "Receipts? Count the belts. Then count your partners. We will wait.",
+          "side": 0,
+          "slot": 0,
+          "isInterruption": true,
+          "index": 1
+        }
+      ]
+    },
+    {
+      "type": "fight",
+      "minutes": 4,
+      "order": 2,
+      "targetSide": 1,
+      "security": true,
+      "beats": [
+        {
+          "text": "All four men meet in the middle as the microphones go down. Security and the referee pry them apart before the first tag is even called.",
+          "actorSide": 0,
+          "targetSide": 1
+        }
+      ]
+    }
+  ],
+  "lines": [],
+  "lineFiles": [
+    "tag-team-lines.bblines"
+  ]
+}

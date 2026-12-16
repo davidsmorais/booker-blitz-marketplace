@@ -1,0 +1,79 @@
+{
+  "format": "bbsegment",
+  "version": 1,
+  "name": "Rematch Clause Demand",
+  "icon": "handshake",
+  "durationMinutes": 10,
+  "location": "ring",
+  "noSides": false,
+  "sideCount": 2,
+  "roleSlots": [
+    {
+      "side": 0,
+      "slot": 0,
+      "role": "speaker"
+    },
+    {
+      "side": 1,
+      "slot": 0,
+      "role": "speaker"
+    }
+  ],
+  "parts": [
+    {
+      "type": "announcement",
+      "minutes": 3,
+      "order": 0,
+      "neutralRoles": [
+        "gm"
+      ],
+      "beats": [
+        {
+          "text": "The GM reads the rematch clause aloud to the building, word by word, while the former champion stands at the ropes listening."
+        }
+      ]
+    },
+    {
+      "type": "promo",
+      "minutes": 4,
+      "order": 1,
+      "targetSide": 0,
+      "lines": [
+        {
+          "phrase": "There it is, in writing. You did not beat me, champion. You outlasted a clause.",
+          "side": 1,
+          "slot": 0,
+          "isInterruption": false,
+          "index": 0
+        },
+        {
+          "phrase": "I counted the days. You counted nothing. That is why the rematch lives.",
+          "side": 1,
+          "slot": 0,
+          "isInterruption": false,
+          "index": 1
+        }
+      ]
+    },
+    {
+      "type": "confrontation",
+      "minutes": 3,
+      "order": 2,
+      "targetSide": 1,
+      "lines": [
+        {
+          "phrase": "Read it again, slowly. I want the whole building to hear how scared you sound.",
+          "side": 0,
+          "slot": 0,
+          "isInterruption": false,
+          "index": 0
+        }
+      ]
+    }
+  ],
+  "lines": [],
+  "lineFiles": [
+    "aew-heel-lines.bblines",
+    "wwe-heel-lines.bblines"
+  ]
+}

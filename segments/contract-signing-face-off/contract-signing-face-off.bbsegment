@@ -1,0 +1,103 @@
+{
+  "format": "bbsegment",
+  "version": 1,
+  "name": "Contract Signing Face-Off",
+  "icon": "file-signature",
+  "durationMinutes": 12,
+  "location": "ring",
+  "noSides": false,
+  "sideCount": 2,
+  "roleSlots": [
+    {
+      "side": 0,
+      "slot": 0,
+      "role": "speaker"
+    },
+    {
+      "side": 0,
+      "slot": 1,
+      "role": "muscle"
+    },
+    {
+      "side": 1,
+      "slot": 0,
+      "role": "speaker"
+    },
+    {
+      "side": 1,
+      "slot": 1,
+      "role": "muscle"
+    }
+  ],
+  "parts": [
+    {
+      "type": "announcement",
+      "minutes": 3,
+      "order": 0,
+      "neutralRoles": [
+        "gm"
+      ],
+      "beats": [
+        {
+          "text": "A table, two chairs, and a single page sit under a white spotlight. The GM sets down the pen and reads the one clause that matters: no disqualification, no count-out, no escape."
+        }
+      ]
+    },
+    {
+      "type": "promo",
+      "minutes": 3,
+      "order": 1,
+      "targetSide": 0,
+      "lines": [
+        {
+          "phrase": "No disqualification means there is nowhere to hide. Sign it, and I get you all to myself.",
+          "side": 1,
+          "slot": 0,
+          "isInterruption": false,
+          "index": 0
+        },
+        {
+          "phrase": "You have been the gold standard long enough. On that night, the standard drops.",
+          "side": 1,
+          "slot": 0,
+          "isInterruption": false,
+          "index": 1
+        }
+      ]
+    },
+    {
+      "type": "confrontation",
+      "minutes": 3,
+      "order": 2,
+      "targetSide": 1,
+      "lines": [
+        {
+          "phrase": "Read it back to me, word for word, so everyone in this building hears you say it.",
+          "side": 0,
+          "slot": 0,
+          "isInterruption": false,
+          "index": 0
+        }
+      ]
+    },
+    {
+      "type": "fight",
+      "minutes": 3,
+      "order": 3,
+      "targetSide": 1,
+      "security": true,
+      "beats": [
+        {
+          "text": "The champion signs first, slams the pen down, and shoves the table into the challenger. Security swarms before the first swing lands.",
+          "actorSide": 0,
+          "targetSide": 1
+        }
+      ]
+    }
+  ],
+  "lines": [],
+  "lineFiles": [
+    "wwe-heel-lines.bblines",
+    "aew-heel-lines.bblines"
+  ]
+}

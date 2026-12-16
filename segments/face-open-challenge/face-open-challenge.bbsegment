@@ -1,0 +1,91 @@
+{
+  "format": "bbsegment",
+  "version": 1,
+  "name": "Face Open Challenge",
+  "icon": "megaphone",
+  "durationMinutes": 9,
+  "location": "ring",
+  "noSides": false,
+  "sideCount": 2,
+  "roleSlots": [
+    {
+      "side": 0,
+      "slot": 0,
+      "role": "speaker"
+    },
+    {
+      "side": 1,
+      "slot": 0,
+      "role": "speaker"
+    },
+    {
+      "side": 1,
+      "slot": 1,
+      "role": "muscle"
+    }
+  ],
+  "parts": [
+    {
+      "type": "announcement",
+      "minutes": 2,
+      "order": 0,
+      "neutralRoles": [
+        "booker"
+      ],
+      "beats": [
+        {
+          "text": "The booker's open challenge is answered before the echo dies. The champion's music cuts, and the challenger is already in the ring."
+        }
+      ]
+    },
+    {
+      "type": "promo",
+      "minutes": 3,
+      "order": 1,
+      "targetSide": 1,
+      "lines": [
+        {
+          "phrase": "Anybody can hold a title when the schedule is kind. I came through the dark matches to ask for the hard way.",
+          "side": 0,
+          "slot": 0,
+          "isInterruption": false,
+          "index": 0
+        },
+        {
+          "phrase": "This crowd paid for a fight, {target} side note: they stay for one.",
+          "side": 0,
+          "slot": 0,
+          "isInterruption": false,
+          "index": 1
+        }
+      ]
+    },
+    {
+      "type": "confrontation",
+      "minutes": 4,
+      "order": 2,
+      "targetSide": 0,
+      "lines": [
+        {
+          "phrase": "Open challenge? You are a warm-up act with good lungs. The next bell rings for me, not for you.",
+          "side": 1,
+          "slot": 0,
+          "isInterruption": false,
+          "index": 0
+        },
+        {
+          "phrase": "Say it louder, {target}. The back row missed your confidence.",
+          "side": 0,
+          "slot": 0,
+          "isInterruption": true,
+          "index": 1
+        }
+      ]
+    }
+  ],
+  "lines": [],
+  "lineFiles": [
+    "aew-face-lines.bblines",
+    "wwe-face-lines.bblines"
+  ]
+}

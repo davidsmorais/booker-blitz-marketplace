@@ -1,0 +1,60 @@
+{
+  "format": "bblines",
+  "version": 1,
+  "name": "Women's Division Lines",
+  "category": "solo",
+  "partTypes": [
+    "promo",
+    "hype"
+  ],
+  "lines": [
+    {
+      "id": "womens-division-lines-01",
+      "kind": "script",
+      "phrase": "Top of the card is not a favour, {target}. It is a debt this division collects every single week.",
+      "voice": "dialogue",
+      "isInterruption": false,
+      "actorAnchor": {
+        "side": 0,
+        "slot": 0
+      },
+      "targetAnchor": {
+        "side": 1,
+        "slot": 0
+      }
+    },
+    {
+      "id": "womens-division-lines-02",
+      "kind": "script",
+      "phrase": "You called us a showcase act. Watch the gate receipts and tell me who draws the house.",
+      "voice": "dialogue",
+      "isInterruption": false,
+      "actorAnchor": {
+        "side": 0,
+        "slot": 0
+      }
+    },
+    {
+      "id": "womens-division-lines-03",
+      "kind": "script",
+      "phrase": "I did not survive the dark matches to decorate your poster. I am the reason the building is full.",
+      "voice": "dialogue",
+      "isInterruption": false,
+      "actorAnchor": {
+        "side": 0,
+        "slot": 0
+      }
+    },
+    {
+      "id": "womens-division-lines-04",
+      "kind": "script",
+      "phrase": "Champion, challenger or hunter: the standard in this division has a name, and it is mine.",
+      "voice": "dialogue",
+      "isInterruption": false,
+      "actorAnchor": {
+        "side": 0,
+        "slot": 0
+      }
+    }
+  ]
+}

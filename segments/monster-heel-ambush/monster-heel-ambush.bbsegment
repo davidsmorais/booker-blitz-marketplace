@@ -1,0 +1,83 @@
+{
+  "format": "bbsegment",
+  "version": 1,
+  "name": "Monster Heel Ambush",
+  "icon": "skull",
+  "durationMinutes": 8,
+  "location": "backstage",
+  "noSides": false,
+  "sideCount": 2,
+  "roleSlots": [
+    {
+      "side": 0,
+      "slot": 0,
+      "role": "speaker"
+    },
+    {
+      "side": 0,
+      "slot": 1,
+      "role": "muscle"
+    },
+    {
+      "side": 1,
+      "slot": 0,
+      "role": "speaker"
+    }
+  ],
+  "parts": [
+    {
+      "type": "interruption",
+      "minutes": 2,
+      "order": 0,
+      "targetSide": 1,
+      "beats": [
+        {
+          "text": "The overhead fluorescents in the backstage corridor buzz and cut out one by one. Footsteps, slow and heavy, come up from behind.",
+          "actorSide": 0,
+          "targetSide": 1
+        }
+      ]
+    },
+    {
+      "type": "promo",
+      "minutes": 3,
+      "order": 1,
+      "targetSide": 1,
+      "lines": [
+        {
+          "phrase": "The corridor belongs to us now. {target}, you should have stayed home tonight.",
+          "side": 0,
+          "slot": 0,
+          "isInterruption": false,
+          "index": 0
+        },
+        {
+          "phrase": "Nobody walks through our territory without paying the toll. Show him what the toll costs.",
+          "side": 0,
+          "slot": 0,
+          "isInterruption": false,
+          "index": 1
+        }
+      ]
+    },
+    {
+      "type": "fight",
+      "minutes": 3,
+      "order": 2,
+      "targetSide": 1,
+      "koSide": 1,
+      "beats": [
+        {
+          "text": "The monster steps out of the dark and folds the target over a steel equipment case. The mouthpiece watches, arms crossed.",
+          "actorSide": 0,
+          "targetSide": 1
+        }
+      ]
+    }
+  ],
+  "lines": [],
+  "lineFiles": [
+    "wwe-heel-lines.bblines",
+    "tag-team-lines.bblines"
+  ]
+}

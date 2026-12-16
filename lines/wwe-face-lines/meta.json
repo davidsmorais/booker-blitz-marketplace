@@ -1,0 +1,18 @@
+{
+  "title": "WWE Face Lines",
+  "author": "Dark Magic Studios",
+  "version": "1.0.0",
+  "releaseDate": "2026-12-16",
+  "updateDate": "2026-12-16",
+  "official": true,
+  "legacy": false,
+  "featured": false,
+  "tags": [
+    "wwe",
+    "face",
+    "promo",
+    "lines"
+  ],
+  "gameVersion": "0.10.1",
+  "license": "CC-BY-4.0"
+}
