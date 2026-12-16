@@ -1,0 +1,68 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/davidsmorais/booker-blitz-marketplace/raw/main/schema/bbmatch.schema.json",
+  "title": "Booker Blitz match type (.bbmatch)",
+  "description": "Matches game format bbmatch version 1 (src/screens/Game/MatchTypeBuilder/utils/bbmatchFile.ts). The envelope and the top-level shape of the match type are checked here. The game's own validator (src/utils/matchTypeSchema.ts) is the authority on rules, structure, phases and stats, and re-checks the file on import.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["format", "version", "matchType"],
+  "properties": {
+    "format": { "const": "bbmatch" },
+    "version": { "const": 1 },
+    "matchType": {
+      "type": "object",
+      "required": ["id", "name", "format", "rules", "structure", "phases", "decision", "stats", "gpHooks"],
+      "properties": {
+        "id": { "type": "string", "minLength": 1 },
+        "source": { "const": "custom" },
+        "name": { "type": "string", "pattern": "\\S" },
+        "description": { "type": "string" },
+        "icon": { "type": "string" },
+        "baseTypeId": { "type": "string" },
+        "format": {
+          "type": "object",
+          "required": ["minSides", "defaultSides", "participantsPerSide", "tornado"],
+          "properties": {
+            "minSides": { "type": "integer", "minimum": 1 },
+            "maxSides": { "type": "integer", "minimum": 1 },
+            "defaultSides": { "type": "integer", "minimum": 1 },
+            "participantsPerSide": {
+              "type": "object",
+              "required": ["min", "default"],
+              "properties": {
+                "min": { "type": "integer", "minimum": 1 },
+                "max": { "type": "integer", "minimum": 1 },
+                "default": { "type": "integer", "minimum": 1 }
+              }
+            },
+            "tornado": { "type": "boolean" }
+          }
+        },
+        "rules": {
+          "type": "object",
+          "required": ["weapons"],
+          "properties": { "weapons": { "enum": ["none", "legal"] } }
+        },
+        "structure": { "enum": ["none", "cage", "cell", "chamber", "double-ring", "ladder", "tlc"] },
+        "doubleRing": { "type": "boolean" },
+        "phases": { "type": "array", "minItems": 1, "items": { "type": "object" } },
+        "decision": {
+          "type": "object",
+          "required": ["mode"],
+          "properties": {
+            "mode": { "enum": ["final-phase", "first-to"] },
+            "phaseWins": { "type": "integer", "minimum": 1 }
+          }
+        },
+        "stats": { "type": "object" },
+        "allowedOutcomeTypes": { "type": "array", "items": { "type": "string" } },
+        "gpHooks": { "type": "array", "items": { "type": "string" } },
+        "aiBookable": { "const": false },
+        "blocksComedy": { "type": "boolean" },
+        "minMinutes": { "type": "number", "minimum": 0 },
+        "noMainEventWrap": { "type": "boolean" },
+        "schemaVersion": { "const": 1 }
+      }
+    }
+  }
+}

@@ -1,6 +1,6 @@
 # Contributing
 
-Themes and databases here are fan-made and unofficial. They are not affiliated with, endorsed by, or licensed by any wrestling promotion, broadcaster, or wrestler.
+Themes, databases, matches, segments and lines here are fan-made and unofficial. They are not affiliated with, endorsed by, or licensed by any wrestling promotion, broadcaster, or wrestler.
 
 ## Licence
 
@@ -9,18 +9,22 @@ Themes and databases here are fan-made and unofficial. They are not affiliated w
 
 ## What to include
 
-One folder, `themes/<slug>/` or `databases/<slug>/`:
+One folder, `themes/<slug>/`, `databases/<slug>/`, `matches/<slug>/`, `segments/<slug>/` or `lines/<slug>/`:
 
 | File | Required |
 |---|---|
-| `<slug>.bbtheme` or `<slug>.bbdb` | Yes. Must match `schema/bbtheme.schema.json` or `schema/bbdb.schema.json`. |
+| `<slug>.bbtheme`, `.bbdb`, `.bbmatch`, `.bbsegment` or `.bblines` | Yes. Must match the schema of the same name in `schema/`. |
 | `README.md` | Yes. Non-empty. For databases, name every image host. |
 | `preview.png` / `.jpg` / `.webp` | Yes. One image, 512 KB or smaller. |
 | `meta.json` | Yes. Title, author, version, `releaseDate`, `updateDate`, `official`, `legacy`, `featured`, tags, `gameVersion`, `license: "CC-BY-4.0"`. Databases with a separate image set also need `imagePackTitle`. |
 
 `releaseDate` and `updateDate` use `YYYY-MM-DD`. Set `official` to `true` for first-party Dark Magic Studios resources, `legacy` to `true` for older-format resources, and `featured` to `true` for resources highlighted in the marketplace. `imagePackTitle` is the display name of the separate image set linked by `imageSetUrl`.
 
-Databases are a single JSON file. Do not embed images. Size cap is 16 MB. Themes cap at 8 MB, matching the game.
+Databases are a single JSON file. Do not embed images. Size cap is 16 MB. Caps match the game: themes 8 MB, matches 1 MB, segments 8 MB, lines 2 MB.
+
+Matches (`.bbmatch`), segments (`.bbsegment`) and lines (`.bblines`) are exports from the game. Export from the Match Type Builder or the Segment Wizard rather than writing them by hand. The schema checks the shape of the file. The game re-checks it on import, and a match type's rules, structure and phases are only fully validated there.
+
+A segment may name `.bblines` files in `lineFiles`. Use the slug of a lines resource plus `.bblines`, for example `solo-the-long-walk.bblines` for `lines/solo-the-long-walk/`. Submit the lines in their own pull request.
 
 ## What stays out of the repo
 
@@ -35,4 +39,4 @@ Email bookerblitz@darkmagicstudios.com with the folder path and why it should co
 
 ## Pull requests
 
-Use the theme or database template. The check fails, and comments on the PR, when the title, README, or preview is missing, the payload does not match the schema, or the PR touches anything outside that one folder.
+Use the matching pull request template (theme, database, match, segment or lines). The check fails, and comments on the PR, when the title, README, or preview is missing, the payload does not match the schema, or the PR touches anything outside that one folder.

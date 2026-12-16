@@ -2,8 +2,9 @@ import assert from "node:assert/strict"
 import { mkdtempSync, cpSync, rmSync } from "node:fs"
 import { tmpdir } from "node:os"
 import { join, resolve } from "node:path"
+import { readFileSync } from "node:fs"
 import { spawnSync } from "node:child_process"
-import { validateMeta } from "./resource.mjs"
+import { KINDS, validateMeta, validatePayload } from "./resource.mjs"
 
 const root = resolve(process.cwd())
 const validate = join(root, "scripts", "validate.mjs")
@@ -44,6 +45,36 @@ expectMetaError("removed verified", { verified: true }, "meta.json verified is n
 expectMetaError("missing image pack title", { imagePackTitle: undefined }, "meta.json imagePackTitle is required when imageSetUrl is set")
 expectMetaError("empty image pack title", { imagePackTitle: " " }, "meta.json imagePackTitle must be a non-empty string up to 120 characters")
 
+const template = (kind) => {
+  const { folder, ext } = KINDS[kind]
+  const raw = readFileSync(join(root, folder, "_template", `your-slug.${ext}`), "utf8")
+  return { raw, data: JSON.parse(raw) }
+}
+
+for (const kind of ["match", "segment", "line"]) {
+  const { raw, data } = template(kind)
+  assert.deepEqual(validatePayload(kind, data, raw), [], `${kind} template payload`)
+  console.log(`${kind} template payload: passed`)
+}
+
+const expectPayloadError = (label, kind, mutate, message) => {
+  const { raw, data } = template(kind)
+  const errors = validatePayload(kind, mutate(structuredClone(data)), raw)
+  assert.ok(errors.some((error) => error.includes(message)), `${label}: expected "${message}", got ${JSON.stringify(errors)}`)
+  console.log(`${label}: passed`)
+}
+
+expectPayloadError("lines bad format", "line", (d) => ({ ...d, format: "bbtheme" }), "bad format marker")
+expectPayloadError("lines bad category", "line", (d) => ({ ...d, category: "nope" }), "valid category")
+expectPayloadError("lines gimmickType outside gimmick", "line", (d) => ({ ...d, gimmickType: "monster" }), "only allowed when category is 'gimmick'")
+expectPayloadError("lines duplicate id", "line", (d) => ({ ...d, lines: [d.lines[0], d.lines[0]] }), "Duplicate line id")
+expectPayloadError("lines unknown part type", "line", (d) => ({ ...d, partTypes: ["wrestle"] }), "Unknown part type")
+expectPayloadError("segment bad location", "segment", (d) => ({ ...d, location: "moon" }), "location")
+expectPayloadError("segment part minutes", "segment", (d) => ({ ...d, parts: [{ ...d.parts[0], minutes: 21 }] }), "minutes")
+expectPayloadError("segment unsafe line file", "segment", (d) => ({ ...d, lineFiles: ["../evil.bblines"] }), "Unsafe line file reference")
+expectPayloadError("match missing matchType", "match", (d) => ({ format: d.format, version: d.version }), "matchType object")
+expectPayloadError("match ai bookable", "match", (d) => ({ ...d, matchType: { ...d.matchType, aiBookable: true } }), "aiBookable must be false")
+
 const expectFail = (label, dir) => {
   const result = spawnSync(process.execPath, [validate, dir], { encoding: "utf8" })
   if (result.status === 0) {
@@ -58,8 +89,8 @@ const expectFail = (label, dir) => {
 }
 
 const good = mkdtempSync(join(tmpdir(), "bb-market-"))
-cpSync(join(root, "themes"), join(good, "themes"), { recursive: true })
-cpSync(join(root, "databases"), join(good, "databases"), { recursive: true })
+for (const { folder } of Object.values(KINDS))
+  cpSync(join(root, folder), join(good, folder), { recursive: true })
 const goodResult = spawnSync(process.execPath, [validate, good], { encoding: "utf8" })
 rmSync(good, { recursive: true, force: true })
 if (goodResult.status !== 0) {

@@ -1,0 +1,15 @@
+{
+  "format": "bblines",
+  "version": 1,
+  "name": "The Long Walk",
+  "category": "solo",
+  "partTypes": ["teaser"],
+  "lines": [
+    {
+      "id": "solo-the-long-walk-01",
+      "kind": "beat",
+      "beatText": "A lone figure paces the length of the empty backstage corridor, rolling a quarter across their knuckles, before the lights cut out.",
+      "actorSide": 0
+    }
+  ]
+}

@@ -1,0 +1,96 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/davidsmorais/booker-blitz-marketplace/raw/main/schema/bblines.schema.json",
+  "title": "Booker Blitz segment lines (.bblines)",
+  "description": "Matches game format bblines version 1 (src/types/bblines.ts). One file holds a named set of scripted lines and beats filed under a category and one or more segment part types.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["format", "version", "name", "category", "partTypes", "lines"],
+  "properties": {
+    "format": { "const": "bblines" },
+    "version": { "const": 1 },
+    "name": { "type": "string", "pattern": "\\S" },
+    "category": { "$ref": "#/$defs/category" },
+    "gimmickType": { "$ref": "#/$defs/gimmickType" },
+    "partTypes": {
+      "type": "array",
+      "minItems": 1,
+      "uniqueItems": true,
+      "items": { "$ref": "#/$defs/partType" }
+    },
+    "lines": {
+      "type": "array",
+      "minItems": 1,
+      "items": { "$ref": "#/$defs/entry" }
+    }
+  },
+  "if": { "required": ["gimmickType"] },
+  "then": { "properties": { "category": { "const": "gimmick" } } },
+  "$defs": {
+    "category": { "enum": ["solo", "pair", "neutral", "gimmick", "confrontation", "group"] },
+    "gimmickType": {
+      "enum": ["monster", "technician", "comedy", "cult-leader", "celebrity", "fighter", "daredevil", "authority", "rebel"]
+    },
+    "partType": {
+      "enum": [
+        "interview",
+        "promo",
+        "confrontation",
+        "interruption",
+        "fight",
+        "announcement",
+        "video_production",
+        "training_highlight",
+        "teaser",
+        "injury",
+        "hype"
+      ]
+    },
+    "sideIndex": { "type": "integer", "minimum": 0 },
+    "anchor": {
+      "oneOf": [
+        { "const": "neutral" },
+        {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["side", "slot"],
+          "properties": {
+            "side": { "$ref": "#/$defs/sideIndex" },
+            "slot": { "$ref": "#/$defs/sideIndex" }
+          }
+        }
+      ]
+    },
+    "entry": {
+      "type": "object",
+      "required": ["id", "kind"],
+      "properties": { "id": { "type": "string", "pattern": "\\S" } },
+      "oneOf": [
+        {
+          "additionalProperties": false,
+          "required": ["id", "kind", "phrase"],
+          "properties": {
+            "id": { "type": "string", "pattern": "\\S" },
+            "kind": { "const": "script" },
+            "phrase": { "type": "string", "pattern": "\\S" },
+            "voice": { "enum": ["dialogue", "narration"] },
+            "isInterruption": { "type": "boolean" },
+            "actorAnchor": { "$ref": "#/$defs/anchor" },
+            "targetAnchor": { "$ref": "#/$defs/anchor" }
+          }
+        },
+        {
+          "additionalProperties": false,
+          "required": ["id", "kind", "beatText"],
+          "properties": {
+            "id": { "type": "string", "pattern": "\\S" },
+            "kind": { "const": "beat" },
+            "beatText": { "type": "string", "pattern": "\\S" },
+            "actorSide": { "$ref": "#/$defs/sideIndex" },
+            "targetSide": { "$ref": "#/$defs/sideIndex" }
+          }
+        }
+      ]
+    }
+  }
+}

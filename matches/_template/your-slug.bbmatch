@@ -1,0 +1,85 @@
+{
+  "format": "bbmatch",
+  "version": 1,
+  "matchType": {
+    "id": "custom-your-match-type",
+    "source": "custom",
+    "version": 1,
+    "name": "Your Match Type",
+    "baseTypeId": "normal",
+    "format": {
+      "minSides": 2,
+      "defaultSides": 2,
+      "participantsPerSide": {
+        "min": 1,
+        "default": 1
+      },
+      "tornado": false
+    },
+    "rules": {
+      "disqualification": true,
+      "countOut": true,
+      "fallsCountAnywhere": false,
+      "weapons": "none"
+    },
+    "structure": "none",
+    "phases": [
+      {
+        "id": "phase-mxjlbvr6-2",
+        "label": "Fall 1",
+        "format": "standard",
+        "winCondition": "pinfall-submission",
+        "entry": {
+          "mode": "all-at-start"
+        },
+        "endsWhen": {
+          "type": "fall"
+        },
+        "carryOver": "everyone"
+      },
+      {
+        "id": "phase-mxjlbvr6-3",
+        "label": "Fall 2",
+        "format": "standard",
+        "winCondition": "pinfall-submission",
+        "entry": {
+          "mode": "all-at-start"
+        },
+        "endsWhen": {
+          "type": "fall"
+        },
+        "carryOver": "everyone"
+      },
+      {
+        "id": "phase-mxjlbvr6-4",
+        "label": "Fall 3",
+        "format": "standard",
+        "winCondition": "pinfall-submission",
+        "entry": {
+          "mode": "all-at-start"
+        },
+        "endsWhen": {
+          "type": "fall"
+        },
+        "carryOver": "everyone"
+      }
+    ],
+    "decision": {
+      "mode": "first-to",
+      "phaseWins": 2
+    },
+    "stats": {
+      "violence": 30,
+      "drawPotential": 50,
+      "extensibility": 50,
+      "injuryRisk": 5,
+      "bladingLikelihood": 5,
+      "defaultSides": 2,
+      "participantsPerSide": 1
+    },
+    "gpHooks": [],
+    "aiBookable": false,
+    "schemaVersion": 1,
+    "icon": "trophy"
+  }
+}

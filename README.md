@@ -1,6 +1,6 @@
 # Booker Blitz Marketplace
 
-Community themes (`.bbtheme`) and databases (`.bbdb`) for [Booker Blitz](https://bookerblitz.com), plus the DataStudio installers published as GitHub Releases.
+Community themes (`.bbtheme`), databases (`.bbdb`), match types (`.bbmatch`), segment templates (`.bbsegment`) and segment lines (`.bblines`) for [Booker Blitz](https://bookerblitz.com), plus the DataStudio installers published as GitHub Releases.
 
 The tooling in this repo is MIT. Each submission is CC BY 4.0. You confirm you have the right to share it.
 
@@ -12,11 +12,11 @@ The tooling in this repo is MIT. Each submission is CC BY 4.0. You confirm you h
 
 ## Submit
 
-Copy `themes/_template` or `databases/_template` to `themes/<your-slug>` or `databases/<your-slug>`. Open a pull request with the matching template.
+Copy the `_template` folder of the kind you are submitting (`themes`, `databases`, `matches`, `segments` or `lines`) to `<kind>/<your-slug>`. Open a pull request with the matching template.
 
 A resource folder contains:
 
-- `<slug>.bbtheme` or `<slug>.bbdb`
+- `<slug>.bbtheme`, `<slug>.bbdb`, `<slug>.bbmatch`, `<slug>.bbsegment` or `<slug>.bblines`
 - `README.md` (what it is, and where database images live)
 - `preview.png`, `preview.jpg`, or `preview.webp`
 - `meta.json` with `title`, `author`, `version`, `releaseDate`, `updateDate`, `official`, `legacy`, `featured`, `tags`, `gameVersion`, and `license`; databases with a separate image set also need `imagePackTitle`

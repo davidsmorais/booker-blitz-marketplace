@@ -1,6 +1,6 @@
 import { execSync } from "node:child_process"
 import { resolve } from "node:path"
-import { listResourceDirs, validateResourceDir } from "./resource.mjs"
+import { KINDS, KIND_FOLDERS, listResourceDirs, validateResourceDir } from "./resource.mjs"
 
 const root = resolve(process.argv[2] ?? process.cwd())
 
@@ -19,7 +19,7 @@ const changedFiles = () => {
 }
 
 const resourceSlug = (file) => {
-  const match = file.match(/^(themes|databases)\/([^/]+)\//)
+  const match = file.match(new RegExp(`^(${KIND_FOLDERS.join("|")})/([^/]+)/`))
   return match ? `${match[1]}/${match[2]}` : null
 }
 
@@ -34,15 +34,16 @@ if (changed) {
   if (slugs.size > 1)
     errors.push(`Pull request touches more than one resource: ${[...slugs].join(", ")}`)
   if (slugs.size === 0 && outside.length === 0)
-    errors.push("Pull request does not contain a themes/<slug>/ or databases/<slug>/ folder")
+    errors.push("Pull request does not contain a resource folder such as themes/<slug>/ or lines/<slug>/")
 }
 
 const dirs = [
-  ...listResourceDirs(root, "themes").map((dir) => ({ dir, kind: "theme" })),
-  ...listResourceDirs(root, "databases").map((dir) => ({ dir, kind: "database" })),
+  ...Object.entries(KINDS).flatMap(([kind, { folder }]) =>
+    listResourceDirs(root, folder).map((dir) => ({ dir, kind })),
+  ),
 ]
 
-if (dirs.length === 0) errors.push("No themes or databases to validate")
+if (dirs.length === 0) errors.push("No resources to validate")
 
 for (const { dir, kind } of dirs) {
   if (changed) {

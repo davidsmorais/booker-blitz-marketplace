@@ -1,6 +1,7 @@
 import { readFileSync, writeFileSync } from "node:fs"
 import { basename, join, resolve } from "node:path"
 import {
+  KINDS,
   RAW_ROOT,
   REPO,
   excerpt,
@@ -21,8 +22,7 @@ const entryFor = (dir, kind) => {
     throw new Error(`${dir}:\n${problems.join("\n")}`)
   }
   const slug = basename(dir)
-  const ext = kind === "theme" ? "bbtheme" : "bbdb"
-  const folder = kind === "theme" ? "themes" : "databases"
+  const { ext, folder } = KINDS[kind]
   const payloadPath = join(dir, `${slug}.${ext}`)
   const meta = readJson(join(dir, "meta.json"))
   const external = typeof meta.downloadUrl === "string"
@@ -108,8 +108,12 @@ const fetchDatastudio = async () => {
   }
 }
 
-const themes = listResourceDirs(root, "themes").map((dir) => entryFor(dir, "theme"))
-const databases = listResourceDirs(root, "databases").map((dir) => entryFor(dir, "database"))
+const entriesFor = (kind) => listResourceDirs(root, KINDS[kind].folder).map((dir) => entryFor(dir, kind))
+const themes = entriesFor("theme")
+const databases = entriesFor("database")
+const matches = entriesFor("match")
+const segments = entriesFor("segment")
+const lines = entriesFor("line")
 const datastudio = await fetchDatastudio()
 
 const manifest = {
@@ -117,8 +121,11 @@ const manifest = {
   generatedAt: new Date().toISOString(),
   themes,
   databases,
+  matches,
+  segments,
+  lines,
   datastudio,
 }
 
 writeFileSync(join(root, "manifest.json"), `${JSON.stringify(manifest, null, 2)}\n`)
-console.log(`[manifest] ${themes.length} theme(s), ${databases.length} database(s), ${datastudio.assets.length} installer(s)`)
+console.log(`[manifest] ${themes.length} theme(s), ${databases.length} database(s), ${matches.length} match(es), ${segments.length} segment(s), ${lines.length} line set(s), ${datastudio.assets.length} installer(s)`)
