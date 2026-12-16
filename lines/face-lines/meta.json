@@ -1,5 +1,5 @@
 {
-  "title": "AEW Face Lines",
+  "title": "Face Lines",
   "author": "Dark Magic Studios",
   "version": "1.0.0",
   "releaseDate": "2026-12-16",
@@ -8,9 +8,9 @@
   "legacy": false,
   "featured": false,
   "tags": [
-    "aew",
     "face",
     "promo",
+    "hype",
     "lines"
   ],
   "gameVersion": "0.10.1",

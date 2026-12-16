@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-16T18:13:11.282Z",
+  "generatedAt": "2026-12-16T18:26:57.684Z",
   "themes": [
     {
       "title": "Barbed Wire",
@@ -251,12 +251,12 @@
       ],
       "gameVersion": "0.10.1",
       "license": "CC-BY-4.0",
-      "readme": "# Backstage Interview Ambush\n\nA calm interview goes wrong when a rival storms the doorway and turns the hallway into a fight.\n\n- Location: backstage · 8 minutes · 2 side(s)\n- Parts: interview, interruption, fight\n- Paired line packs: wwe-heel-lines.bblines, aew-heel-lines.bblines\n\n## Install\n\nImport the .bbsegment file in DataStudio. It validates against the bbsegment schema; import it with the paired .bblines packs installed for the full text set.\n",
-      "readmeExcerpt": "Backstage Interview Ambush A calm interview goes wrong when a rival storms the doorway and turns the hallway into a fight. - Location: backstage · 8 minutes · 2 side(s) - Parts: interview, interruption, fight - Paired line packs: wwe-heel-lines.bblines, aew-heel-lines.bblines In…",
+      "readme": "# Backstage Interview Ambush\n\nA calm interview goes wrong when a rival storms the doorway and turns the hallway into a fight.\n\n- Location: backstage · 8 minutes · 2 side(s)\n- Parts: interview, interruption, fight\n- Paired line packs: heel-lines.bblines\n\n## Install\n\nImport the .bbsegment file in DataStudio. It validates against the bbsegment schema; import it with the paired .bblines packs installed for the full text set.\n",
+      "readmeExcerpt": "Backstage Interview Ambush A calm interview goes wrong when a rival storms the doorway and turns the hallway into a fight. - Location: backstage · 8 minutes · 2 side(s) - Parts: interview, interruption, fight - Paired line packs: heel-lines.bblines Install Import the .bbsegment …",
       "downloadUrl": "https://raw.githubusercontent.com/davidsmorais/booker-blitz-marketplace/main/segments/backstage-interview-ambush/backstage-interview-ambush.bbsegment",
       "imageUrl": "https://raw.githubusercontent.com/davidsmorais/booker-blitz-marketplace/main/segments/backstage-interview-ambush/preview.jpg",
-      "sha256": "4177ce859066312e171ff153fa381c4514495cedab0fe5b518cf13d64972d3ac",
-      "size": 1560
+      "sha256": "87840302c6a8c2d34568dea12e2b63cf9b2b21742ab088eca8ba78207bccb7ad",
+      "size": 1526
     },
     {
       "title": "Celebrity Fighter Red-Carpet",
@@ -276,12 +276,12 @@
       ],
       "gameVersion": "0.10.1",
       "license": "CC-BY-4.0",
-      "readme": "# Celebrity Fighter Red-Carpet\n\nA celebrity guest fighter works the red carpet, a real wrestler crashes the interview, and security closes in.\n\n- Location: outside · 10 minutes · 2 sides\n- Parts: interview, interruption, confrontation\n- Paired line packs: aew-heel-lines.bblines, tag-team-lines.bblines\n\n## Install\n\nImport the .bbsegment file in DataStudio. It validates against the bbsegment schema; import it with the paired .bblines packs installed for the full text set.\n",
-      "readmeExcerpt": "Celebrity Fighter Red-Carpet A celebrity guest fighter works the red carpet, a real wrestler crashes the interview, and security closes in. - Location: outside · 10 minutes · 2 sides - Parts: interview, interruption, confrontation - Paired line packs: aew-heel-lines.bblines, tag…",
+      "readme": "# Celebrity Fighter Red-Carpet\n\nA celebrity guest fighter works the red carpet, a real wrestler crashes the interview, and security closes in.\n\n- Location: outside · 10 minutes · 2 sides\n- Parts: interview, interruption, confrontation\n- Paired line packs: heel-lines.bblines, tag-team-lines.bblines\n\n## Install\n\nImport the .bbsegment file in DataStudio. It validates against the bbsegment schema; import it with the paired .bblines packs installed for the full text set.\n",
+      "readmeExcerpt": "Celebrity Fighter Red-Carpet A celebrity guest fighter works the red carpet, a real wrestler crashes the interview, and security closes in. - Location: outside · 10 minutes · 2 sides - Parts: interview, interruption, confrontation - Paired line packs: heel-lines.bblines, tag-tea…",
       "downloadUrl": "https://raw.githubusercontent.com/davidsmorais/booker-blitz-marketplace/main/segments/celebrity-fighter-red-carpet/celebrity-fighter-red-carpet.bbsegment",
       "imageUrl": "https://raw.githubusercontent.com/davidsmorais/booker-blitz-marketplace/main/segments/celebrity-fighter-red-carpet/preview.jpg",
-      "sha256": "51126ad1218edd2bb3e201267a7a2a87378df33d04a899ec5f9c525e77b322ae",
-      "size": 2572
+      "sha256": "4de96def113111b61942ca9a6e7977da0e0876cca84a804f0fa8ef9895d97c8f",
+      "size": 2568
     },
     {
       "title": "Contract Signing Face-Off",
@@ -300,12 +300,12 @@
       ],
       "gameVersion": "0.10.1",
       "license": "CC-BY-4.0",
-      "readme": "# Contract Signing Face-Off\n\nA table, two chairs and one dangerous clause. The GM announces, both sides talk, and the signing ends in a shove.\n\n- Location: ring · 12 minutes · 2 sides\n- Parts: announcement, promo, confrontation, fight\n- Paired line packs: wwe-heel-lines.bblines, aew-heel-lines.bblines\n\n## Install\n\nImport the .bbsegment file in DataStudio. It validates against the bbsegment schema; import it with the paired .bblines packs installed for the full text set.\n",
-      "readmeExcerpt": "Contract Signing Face-Off A table, two chairs and one dangerous clause. The GM announces, both sides talk, and the signing ends in a shove. - Location: ring · 12 minutes · 2 sides - Parts: announcement, promo, confrontation, fight - Paired line packs: wwe-heel-lines.bblines, aew…",
+      "readme": "# Contract Signing Face-Off\n\nA table, two chairs and one dangerous clause. The GM announces, both sides talk, and the signing ends in a shove.\n\n- Location: ring · 12 minutes · 2 sides\n- Parts: announcement, promo, confrontation, fight\n- Paired line packs: heel-lines.bblines\n\n## Install\n\nImport the .bbsegment file in DataStudio. It validates against the bbsegment schema; import it with the paired .bblines packs installed for the full text set.\n",
+      "readmeExcerpt": "Contract Signing Face-Off A table, two chairs and one dangerous clause. The GM announces, both sides talk, and the signing ends in a shove. - Location: ring · 12 minutes · 2 sides - Parts: announcement, promo, confrontation, fight - Paired line packs: heel-lines.bblines Install …",
       "downloadUrl": "https://raw.githubusercontent.com/davidsmorais/booker-blitz-marketplace/main/segments/contract-signing-face-off/contract-signing-face-off.bbsegment",
       "imageUrl": "https://raw.githubusercontent.com/davidsmorais/booker-blitz-marketplace/main/segments/contract-signing-face-off/preview.jpg",
-      "sha256": "9da109d6cddd6759c69f221396aeee7de2b7bc12bcbb7e785919a1e6ea923e35",
-      "size": 2283
+      "sha256": "21b9dca288d484c2777d6c25c56f876437dd55b6cb63f2739e44a646f411372b",
+      "size": 2249
     },
     {
       "title": "Cult Leader Recruitment",
@@ -324,12 +324,12 @@
       ],
       "gameVersion": "0.10.1",
       "license": "CC-BY-4.0",
-      "readme": "# Cult Leader Recruitment\n\nA cult leader dims the lights and offers a lost fighter a place in the family. The fighter refuses, for now.\n\n- Location: ring · 10 minutes · 2 sides\n- Parts: promo, confrontation, promo\n- Paired line packs: wwe-heel-lines.bblines, aew-heel-lines.bblines\n\n## Install\n\nImport the .bbsegment file in DataStudio. It validates against the bbsegment schema; import it with the paired .bblines packs installed for the full text set.\n",
-      "readmeExcerpt": "Cult Leader Recruitment A cult leader dims the lights and offers a lost fighter a place in the family. The fighter refuses, for now. - Location: ring · 10 minutes · 2 sides - Parts: promo, confrontation, promo - Paired line packs: wwe-heel-lines.bblines, aew-heel-lines.bblines I…",
+      "readme": "# Cult Leader Recruitment\n\nA cult leader dims the lights and offers a lost fighter a place in the family. The fighter refuses, for now.\n\n- Location: ring · 10 minutes · 2 sides\n- Parts: promo, confrontation, promo\n- Paired line packs: heel-lines.bblines\n\n## Install\n\nImport the .bbsegment file in DataStudio. It validates against the bbsegment schema; import it with the paired .bblines packs installed for the full text set.\n",
+      "readmeExcerpt": "Cult Leader Recruitment A cult leader dims the lights and offers a lost fighter a place in the family. The fighter refuses, for now. - Location: ring · 10 minutes · 2 sides - Parts: promo, confrontation, promo - Paired line packs: heel-lines.bblines Install Import the .bbsegment…",
       "downloadUrl": "https://raw.githubusercontent.com/davidsmorais/booker-blitz-marketplace/main/segments/cult-leader-recruitment/cult-leader-recruitment.bbsegment",
       "imageUrl": "https://raw.githubusercontent.com/davidsmorais/booker-blitz-marketplace/main/segments/cult-leader-recruitment/preview.jpg",
-      "sha256": "d8d632d09e0486c5daddff14c5c917d214c4bc75b00d7d8a7f8d5b9a7dde4a7a",
-      "size": 2492
+      "sha256": "ebe33025b099396477fc37c43bfe20a967a4426c76fcd4a9a4f0e0d58f3626b2",
+      "size": 2458
     },
     {
       "title": "Face Open Challenge",
@@ -349,12 +349,12 @@
       ],
       "gameVersion": "0.10.1",
       "license": "CC-BY-4.0",
-      "readme": "# Face Open Challenge\n\nA face issues an open challenge on the mic, the champion answers from the apron, and the stare-down sells the match.\n\n- Location: ring · 9 minutes · 2 side(s)\n- Parts: announcement, promo, confrontation\n- Paired line packs: aew-face-lines.bblines, wwe-face-lines.bblines\n\n## Install\n\nImport the .bbsegment file in DataStudio. It validates against the bbsegment schema; import it with the paired .bblines packs installed for the full text set.\n",
-      "readmeExcerpt": "Face Open Challenge A face issues an open challenge on the mic, the champion answers from the apron, and the stare-down sells the match. - Location: ring · 9 minutes · 2 side(s) - Parts: announcement, promo, confrontation - Paired line packs: aew-face-lines.bblines, wwe-face-lin…",
+      "readme": "# Face Open Challenge\n\nA face issues an open challenge on the mic, the champion answers from the apron, and the stare-down sells the match.\n\n- Location: ring · 9 minutes · 2 side(s)\n- Parts: announcement, promo, confrontation\n- Paired line packs: face-lines.bblines\n\n## Install\n\nImport the .bbsegment file in DataStudio. It validates against the bbsegment schema; import it with the paired .bblines packs installed for the full text set.\n",
+      "readmeExcerpt": "Face Open Challenge A face issues an open challenge on the mic, the champion answers from the apron, and the stare-down sells the match. - Location: ring · 9 minutes · 2 side(s) - Parts: announcement, promo, confrontation - Paired line packs: face-lines.bblines Install Import th…",
       "downloadUrl": "https://raw.githubusercontent.com/davidsmorais/booker-blitz-marketplace/main/segments/face-open-challenge/face-open-challenge.bbsegment",
       "imageUrl": "https://raw.githubusercontent.com/davidsmorais/booker-blitz-marketplace/main/segments/face-open-challenge/preview.jpg",
-      "sha256": "3206005b829d32bcc8c08f657daa04351aa058892c4ceb1346438a74274d5579",
-      "size": 2010
+      "sha256": "8fddc9a8d2900ba750dbf4f3b79db0fbf9257f473e88ff8bfd9af0653ba4724c",
+      "size": 1976
     },
     {
       "title": "Monster Heel Ambush",
@@ -374,12 +374,12 @@
       ],
       "gameVersion": "0.10.1",
       "license": "CC-BY-4.0",
-      "readme": "# Monster Heel Ambush\n\nBackstage corridor ambush: lights die, the monster talks, and the target pays the toll.\n\n- Location: backstage · 8 minutes · 2 sides\n- Parts: interruption, promo, fight\n- Paired line packs: wwe-heel-lines.bblines, tag-team-lines.bblines\n\n## Install\n\nImport the .bbsegment file in DataStudio. It validates against the bbsegment schema; import it with the paired .bblines packs installed for the full text set.\n",
-      "readmeExcerpt": "Monster Heel Ambush Backstage corridor ambush: lights die, the monster talks, and the target pays the toll. - Location: backstage · 8 minutes · 2 sides - Parts: interruption, promo, fight - Paired line packs: wwe-heel-lines.bblines, tag-team-lines.bblines Install Import the .bbs…",
+      "readme": "# Monster Heel Ambush\n\nBackstage corridor ambush: lights die, the monster talks, and the target pays the toll.\n\n- Location: backstage · 8 minutes · 2 sides\n- Parts: interruption, promo, fight\n- Paired line packs: heel-lines.bblines, tag-team-lines.bblines\n\n## Install\n\nImport the .bbsegment file in DataStudio. It validates against the bbsegment schema; import it with the paired .bblines packs installed for the full text set.\n",
+      "readmeExcerpt": "Monster Heel Ambush Backstage corridor ambush: lights die, the monster talks, and the target pays the toll. - Location: backstage · 8 minutes · 2 sides - Parts: interruption, promo, fight - Paired line packs: heel-lines.bblines, tag-team-lines.bblines Install Import the .bbsegme…",
       "downloadUrl": "https://raw.githubusercontent.com/davidsmorais/booker-blitz-marketplace/main/segments/monster-heel-ambush/monster-heel-ambush.bbsegment",
       "imageUrl": "https://raw.githubusercontent.com/davidsmorais/booker-blitz-marketplace/main/segments/monster-heel-ambush/preview.jpg",
-      "sha256": "98752cf79b29feddead651959ff38890d63fcfd95cddad1fcf9b1d3f9bf6afbc",
-      "size": 1812
+      "sha256": "f8a7627dd9beed9e7d7b7f2107da0a23b56001e2a3a290f24d8f957f884d8f6b",
+      "size": 1808
     },
     {
       "title": "Tag Team Face-Off",
@@ -424,12 +424,12 @@
       ],
       "gameVersion": "0.10.1",
       "license": "CC-BY-4.0",
-      "readme": "# The Turn\n\nA heel turn explained live: the traitor justifies the betrayal on the mic while the betrayed demands a fight.\n\n- Location: ring · 11 minutes · 2 side(s)\n- Parts: promo, confrontation, fight\n- Paired line packs: wwe-heel-lines.bblines, aew-heel-lines.bblines, tag-team-lines.bblines\n\n## Install\n\nImport the .bbsegment file in DataStudio. It validates against the bbsegment schema; import it with the paired .bblines packs installed for the full text set.\n",
-      "readmeExcerpt": "The Turn A heel turn explained live: the traitor justifies the betrayal on the mic while the betrayed demands a fight. - Location: ring · 11 minutes · 2 side(s) - Parts: promo, confrontation, fight - Paired line packs: wwe-heel-lines.bblines, aew-heel-lines.bblines, tag-team-lin…",
+      "readme": "# The Turn\n\nA heel turn explained live: the traitor justifies the betrayal on the mic while the betrayed demands a fight.\n\n- Location: ring · 11 minutes · 2 side(s)\n- Parts: promo, confrontation, fight\n- Paired line packs: heel-lines.bblines, tag-team-lines.bblines\n\n## Install\n\nImport the .bbsegment file in DataStudio. It validates against the bbsegment schema; import it with the paired .bblines packs installed for the full text set.\n",
+      "readmeExcerpt": "The Turn A heel turn explained live: the traitor justifies the betrayal on the mic while the betrayed demands a fight. - Location: ring · 11 minutes · 2 side(s) - Parts: promo, confrontation, fight - Paired line packs: heel-lines.bblines, tag-team-lines.bblines Install Import th…",
       "downloadUrl": "https://raw.githubusercontent.com/davidsmorais/booker-blitz-marketplace/main/segments/the-turn-explanation/the-turn-explanation.bbsegment",
       "imageUrl": "https://raw.githubusercontent.com/davidsmorais/booker-blitz-marketplace/main/segments/the-turn-explanation/preview.jpg",
-      "sha256": "c377c31dcacccdf08619de2394d07c2ec622ae6cb25845ef064fb9a0b5c7e57d",
-      "size": 2064
+      "sha256": "c91704f28990bcacd74ce066adef901f06dee6360fc04cacdb804031e8dff8e5",
+      "size": 2030
     },
     {
       "title": "Rematch Clause Demand",
@@ -449,12 +449,12 @@
       ],
       "gameVersion": "0.10.1",
       "license": "CC-BY-4.0",
-      "readme": "# Rematch Clause Demand\n\nThe GM reads the rematch clause into the mic. The challenger claims it, the champion complains, and the date gets set on air.\n\n- Location: ring · 10 minutes · 2 side(s)\n- Parts: announcement, promo, confrontation\n- Paired line packs: aew-heel-lines.bblines, wwe-heel-lines.bblines\n\n## Install\n\nImport the .bbsegment file in DataStudio. It validates against the bbsegment schema; import it with the paired .bblines packs installed for the full text set.\n",
-      "readmeExcerpt": "Rematch Clause Demand The GM reads the rematch clause into the mic. The challenger claims it, the champion complains, and the date gets set on air. - Location: ring · 10 minutes · 2 side(s) - Parts: announcement, promo, confrontation - Paired line packs: aew-heel-lines.bblines, …",
+      "readme": "# Rematch Clause Demand\n\nThe GM reads the rematch clause into the mic. The challenger claims it, the champion complains, and the date gets set on air.\n\n- Location: ring · 10 minutes · 2 side(s)\n- Parts: announcement, promo, confrontation\n- Paired line packs: heel-lines.bblines\n\n## Install\n\nImport the .bbsegment file in DataStudio. It validates against the bbsegment schema; import it with the paired .bblines packs installed for the full text set.\n",
+      "readmeExcerpt": "Rematch Clause Demand The GM reads the rematch clause into the mic. The challenger claims it, the champion complains, and the date gets set on air. - Location: ring · 10 minutes · 2 side(s) - Parts: announcement, promo, confrontation - Paired line packs: heel-lines.bblines Insta…",
       "downloadUrl": "https://raw.githubusercontent.com/davidsmorais/booker-blitz-marketplace/main/segments/title-rematch-demand/title-rematch-demand.bbsegment",
       "imageUrl": "https://raw.githubusercontent.com/davidsmorais/booker-blitz-marketplace/main/segments/title-rematch-demand/preview.jpg",
-      "sha256": "bcfffbbaf7da5e77214108a32dfceb8e88ecdf423a45dba8050888f3f9609062",
-      "size": 1688
+      "sha256": "d61c8d7b3ecbe71c1819a71339d84e81767824fc79763580a4efcf8246534825",
+      "size": 1654
     },
     {
       "title": "Veteran Farewell Promo",
@@ -474,19 +474,19 @@
       ],
       "gameVersion": "0.10.1",
       "license": "CC-BY-4.0",
-      "readme": "# Veteran Farewell Promo\n\nA one-sided farewell speech: no opponent, just the veteran, the spotlight, and a thank-you to the building.\n\n- Location: ring · 10 minutes · 1 side(s)\n- Parts: announcement, promo, hype\n- Paired line packs: aew-face-lines.bblines, wwe-face-lines.bblines\n\n## Install\n\nImport the .bbsegment file in DataStudio. It validates against the bbsegment schema; import it with the paired .bblines packs installed for the full text set.\n",
-      "readmeExcerpt": "Veteran Farewell Promo A one-sided farewell speech: no opponent, just the veteran, the spotlight, and a thank-you to the building. - Location: ring · 10 minutes · 1 side(s) - Parts: announcement, promo, hype - Paired line packs: aew-face-lines.bblines, wwe-face-lines.bblines Ins…",
+      "readme": "# Veteran Farewell Promo\n\nA one-sided farewell speech: no opponent, just the veteran, the spotlight, and a thank-you to the building.\n\n- Location: ring · 10 minutes · 1 side(s)\n- Parts: announcement, promo, hype\n- Paired line packs: face-lines.bblines\n\n## Install\n\nImport the .bbsegment file in DataStudio. It validates against the bbsegment schema; import it with the paired .bblines packs installed for the full text set.\n",
+      "readmeExcerpt": "Veteran Farewell Promo A one-sided farewell speech: no opponent, just the veteran, the spotlight, and a thank-you to the building. - Location: ring · 10 minutes · 1 side(s) - Parts: announcement, promo, hype - Paired line packs: face-lines.bblines Install Import the .bbsegment f…",
       "downloadUrl": "https://raw.githubusercontent.com/davidsmorais/booker-blitz-marketplace/main/segments/veteran-farewell-promo/veteran-farewell-promo.bbsegment",
       "imageUrl": "https://raw.githubusercontent.com/davidsmorais/booker-blitz-marketplace/main/segments/veteran-farewell-promo/preview.jpg",
-      "sha256": "193e727e003e3c773d34ac66f5c0e87983877a04304e62cfa528f66dd0d532ba",
-      "size": 1638
+      "sha256": "1a7ccd966ddd7f8ce7e3c7344d1b9831cf6f883b8809dff0b81160da4c6cdba1",
+      "size": 1604
     }
   ],
   "lines": [
     {
-      "title": "AEW Face Lines",
+      "title": "Face Lines",
       "author": "Dark Magic Studios",
-      "slug": "aew-face-lines",
+      "slug": "face-lines",
       "version": "1.0.0",
       "releaseDate": "2026-12-16",
       "updateDate": "2026-12-16",
@@ -494,24 +494,24 @@
       "legacy": false,
       "featured": false,
       "tags": [
-        "aew",
         "face",
         "promo",
+        "hype",
         "lines"
       ],
       "gameVersion": "0.10.1",
       "license": "CC-BY-4.0",
-      "readme": "# AEW Face Lines\n\nUnderdog-fighter face promos for the modern athletic style: earned, not announced, and aimed straight at the last row.\n\n- Category: solo\n- Fits segment parts: promo, interview\n- Lines: 4 (script lines use {actor}/{target} placeholders filled by the game)\n\n## Install\n\nImport the .bblines file in DataStudio, or download it from the marketplace page. Test import with the game's segment editor: the lines validate against the bblines schema.\n",
-      "readmeExcerpt": "AEW Face Lines Underdog-fighter face promos for the modern athletic style: earned, not announced, and aimed straight at the last row. - Category: solo - Fits segment parts: promo, interview - Lines: 4 (script lines use {actor}/{target} placeholders filled by the game) Install Im…",
-      "downloadUrl": "https://raw.githubusercontent.com/davidsmorais/booker-blitz-marketplace/main/lines/aew-face-lines/aew-face-lines.bblines",
-      "imageUrl": "https://raw.githubusercontent.com/davidsmorais/booker-blitz-marketplace/main/lines/aew-face-lines/preview.jpg",
-      "sha256": "afd3ff9848c3bb8825795b728f3d3978efefb4a93500cc68a9cfcacfdec88883",
-      "size": 1425
+      "readme": "# Face Lines\n\nPromotion-neutral face lines: earned underdog defiance and big-show crowd pleasers in one pack. Merged from the former AEW and WWE face packs; no promotion names or slogans in the text.\n\n- Category: solo\n- Fits segment parts: promo, interview, hype\n- Lines: 8 (script lines use {actor}/{target} placeholders filled by the game)\n\n## Install\n\nImport the .bblines file in DataStudio, or download it from the marketplace page. Test import with the game's segment editor: the lines validate against the bblines schema.\n",
+      "readmeExcerpt": "Face Lines Promotion-neutral face lines: earned underdog defiance and big-show crowd pleasers in one pack. Merged from the former AEW and WWE face packs; no promotion names or slogans in the text. - Category: solo - Fits segment parts: promo, interview, hype - Lines: 8 (script l…",
+      "downloadUrl": "https://raw.githubusercontent.com/davidsmorais/booker-blitz-marketplace/main/lines/face-lines/face-lines.bblines",
+      "imageUrl": "https://raw.githubusercontent.com/davidsmorais/booker-blitz-marketplace/main/lines/face-lines/preview.jpg",
+      "sha256": "e496c598f54dcd927b3dc86838431cc6d6b6e3fb1f97c002ea4257c1c01ae028",
+      "size": 2619
     },
     {
-      "title": "AEW Heel Lines",
+      "title": "Heel Lines",
       "author": "Dark Magic Studios",
-      "slug": "aew-heel-lines",
+      "slug": "heel-lines",
       "version": "1.0.0",
       "releaseDate": "2026-12-16",
       "updateDate": "2026-12-16",
@@ -519,19 +519,18 @@
       "legacy": false,
       "featured": false,
       "tags": [
-        "aew",
         "heel",
         "promo",
         "lines"
       ],
       "gameVersion": "0.10.1",
       "license": "CC-BY-4.0",
-      "readme": "# AEW Heel Lines\n\nCocky, athletic, worked-shoot heel promos in a modern US TV style: no catchphrases, just ego with receipts.\n\n- Category: solo\n- Fits segment parts: promo, confrontation\n- Lines: 4 (script lines use {actor}/{target} placeholders filled by the game)\n\n## Install\n\nImport the .bblines file in DataStudio, or download it from the marketplace page. Test import with the game's segment editor: the lines validate against the bblines schema.\n",
-      "readmeExcerpt": "AEW Heel Lines Cocky, athletic, worked-shoot heel promos in a modern US TV style: no catchphrases, just ego with receipts. - Category: solo - Fits segment parts: promo, confrontation - Lines: 4 (script lines use {actor}/{target} placeholders filled by the game) Install Import th…",
-      "downloadUrl": "https://raw.githubusercontent.com/davidsmorais/booker-blitz-marketplace/main/lines/aew-heel-lines/aew-heel-lines.bblines",
-      "imageUrl": "https://raw.githubusercontent.com/davidsmorais/booker-blitz-marketplace/main/lines/aew-heel-lines/preview.jpg",
-      "sha256": "8138a087b31c9b78c50addd787ca1e9ba13b0e191ee03ef6011ded94b0bc0076",
-      "size": 1558
+      "readme": "# Heel Lines\n\nPromotion-neutral heel lines: cocky athletic ego and corporate main-event contempt in one pack. Merged from the former AEW and WWE heel packs; no promotion names or slogans in the text.\n\n- Category: solo\n- Fits segment parts: promo, confrontation\n- Lines: 8 (script lines use {actor}/{target} placeholders filled by the game)\n\n## Install\n\nImport the .bblines file in DataStudio, or download it from the marketplace page. Test import with the game's segment editor: the lines validate against the bblines schema.\n",
+      "readmeExcerpt": "Heel Lines Promotion-neutral heel lines: cocky athletic ego and corporate main-event contempt in one pack. Merged from the former AEW and WWE heel packs; no promotion names or slogans in the text. - Category: solo - Fits segment parts: promo, confrontation - Lines: 8 (script lin…",
+      "downloadUrl": "https://raw.githubusercontent.com/davidsmorais/booker-blitz-marketplace/main/lines/heel-lines/heel-lines.bblines",
+      "imageUrl": "https://raw.githubusercontent.com/davidsmorais/booker-blitz-marketplace/main/lines/heel-lines/preview.jpg",
+      "sha256": "4d700141992bf112a0f3c52632e92641dc20e482712263c0f82db34ea69b115c",
+      "size": 2847
     },
     {
       "title": "Lucha Lines",
@@ -634,56 +633,6 @@
       "imageUrl": "https://raw.githubusercontent.com/davidsmorais/booker-blitz-marketplace/main/lines/womens-division-lines/preview.jpg",
       "sha256": "72dd85e6b9f409a44e7ba0c4b8c520f609d39b30569b2ac9b481120313bfd673",
       "size": 1494
-    },
-    {
-      "title": "WWE Face Lines",
-      "author": "Dark Magic Studios",
-      "slug": "wwe-face-lines",
-      "version": "1.0.0",
-      "releaseDate": "2026-12-16",
-      "updateDate": "2026-12-16",
-      "official": true,
-      "legacy": false,
-      "featured": false,
-      "tags": [
-        "wwe",
-        "face",
-        "promo",
-        "lines"
-      ],
-      "gameVersion": "0.10.1",
-      "license": "CC-BY-4.0",
-      "readme": "# WWE Face Lines\n\nBig-show face promos built on debt and defiance: the crowd-pleaser who was written off and came back louder.\n\n- Category: solo\n- Fits segment parts: promo, hype\n- Lines: 4 (script lines use {actor}/{target} placeholders filled by the game)\n\n## Install\n\nImport the .bblines file in DataStudio, or download it from the marketplace page. Test import with the game's segment editor: the lines validate against the bblines schema.\n",
-      "readmeExcerpt": "WWE Face Lines Big-show face promos built on debt and defiance: the crowd-pleaser who was written off and came back louder. - Category: solo - Fits segment parts: promo, hype - Lines: 4 (script lines use {actor}/{target} placeholders filled by the game) Install Import the .bblin…",
-      "downloadUrl": "https://raw.githubusercontent.com/davidsmorais/booker-blitz-marketplace/main/lines/wwe-face-lines/wwe-face-lines.bblines",
-      "imageUrl": "https://raw.githubusercontent.com/davidsmorais/booker-blitz-marketplace/main/lines/wwe-face-lines/preview.jpg",
-      "sha256": "609ba47507d717d95ca710230162dfdce1430e44c8920bbb4e7bcdc06283bd0c",
-      "size": 1373
-    },
-    {
-      "title": "WWE Heel Lines",
-      "author": "Dark Magic Studios",
-      "slug": "wwe-heel-lines",
-      "version": "1.0.0",
-      "releaseDate": "2026-12-16",
-      "updateDate": "2026-12-16",
-      "official": true,
-      "legacy": false,
-      "featured": false,
-      "tags": [
-        "wwe",
-        "heel",
-        "promo",
-        "lines"
-      ],
-      "gameVersion": "0.10.1",
-      "license": "CC-BY-4.0",
-      "readme": "# WWE Heel Lines\n\nCorporate, main-event heel promos in the big-show style: polished suits, power language, and contempt for the whole roster.\n\n- Category: solo\n- Fits segment parts: promo, confrontation\n- Lines: 4 (script lines use {actor}/{target} placeholders filled by the game)\n\n## Install\n\nImport the .bblines file in DataStudio, or download it from the marketplace page. Test import with the game's segment editor: the lines validate against the bblines schema.\n",
-      "readmeExcerpt": "WWE Heel Lines Corporate, main-event heel promos in the big-show style: polished suits, power language, and contempt for the whole roster. - Category: solo - Fits segment parts: promo, confrontation - Lines: 4 (script lines use {actor}/{target} placeholders filled by the game) I…",
-      "downloadUrl": "https://raw.githubusercontent.com/davidsmorais/booker-blitz-marketplace/main/lines/wwe-heel-lines/wwe-heel-lines.bblines",
-      "imageUrl": "https://raw.githubusercontent.com/davidsmorais/booker-blitz-marketplace/main/lines/wwe-heel-lines/preview.jpg",
-      "sha256": "907837d1a245305d0927a10b55c88a57d51f229dbb8cc8dd3f973dfc6d143ab8",
-      "size": 1489
     }
   ],
   "datastudio": {

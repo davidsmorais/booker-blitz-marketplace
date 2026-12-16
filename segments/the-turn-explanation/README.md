@@ -4,7 +4,7 @@ A heel turn explained live: the traitor justifies the betrayal on the mic while 
 
 - Location: ring · 11 minutes · 2 side(s)
 - Parts: promo, confrontation, fight
-- Paired line packs: wwe-heel-lines.bblines, aew-heel-lines.bblines, tag-team-lines.bblines
+- Paired line packs: heel-lines.bblines, tag-team-lines.bblines
 
 ## Install
 

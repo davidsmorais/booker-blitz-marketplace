@@ -4,7 +4,7 @@ The GM reads the rematch clause into the mic. The challenger claims it, the cham
 
 - Location: ring · 10 minutes · 2 side(s)
 - Parts: announcement, promo, confrontation
-- Paired line packs: aew-heel-lines.bblines, wwe-heel-lines.bblines
+- Paired line packs: heel-lines.bblines
 
 ## Install
 

@@ -4,7 +4,7 @@ Backstage corridor ambush: lights die, the monster talks, and the target pays th
 
 - Location: backstage · 8 minutes · 2 sides
 - Parts: interruption, promo, fight
-- Paired line packs: wwe-heel-lines.bblines, tag-team-lines.bblines
+- Paired line packs: heel-lines.bblines, tag-team-lines.bblines
 
 ## Install
 

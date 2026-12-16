@@ -4,7 +4,7 @@ A face issues an open challenge on the mic, the champion answers from the apron,
 
 - Location: ring · 9 minutes · 2 side(s)
 - Parts: announcement, promo, confrontation
-- Paired line packs: aew-face-lines.bblines, wwe-face-lines.bblines
+- Paired line packs: face-lines.bblines
 
 ## Install
 
