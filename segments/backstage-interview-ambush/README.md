@@ -4,7 +4,7 @@ A calm interview goes wrong when a rival storms the doorway and turns the hallwa
 
 - Location: backstage · 8 minutes · 2 side(s)
 - Parts: interview, interruption, fight
-- Paired line packs: wwe-heel-lines.bblines, aew-heel-lines.bblines
+- Paired line packs: heel-lines.bblines
 
 ## Install
 

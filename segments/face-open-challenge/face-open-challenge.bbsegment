@@ -85,7 +85,6 @@
   ],
   "lines": [],
   "lineFiles": [
-    "aew-face-lines.bblines",
-    "wwe-face-lines.bblines"
+    "face-lines.bblines"
   ]
 }

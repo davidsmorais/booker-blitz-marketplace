@@ -1,0 +1,112 @@
+{
+  "format": "bblines",
+  "version": 1,
+  "name": "Heel Lines",
+  "category": "solo",
+  "partTypes": [
+    "promo",
+    "confrontation"
+  ],
+  "lines": [
+    {
+      "id": "heel-lines-01",
+      "kind": "script",
+      "phrase": "You call this a locker room? I call it a waiting room. When I walk in, everybody finds their spine or finds the door.",
+      "voice": "dialogue",
+      "isInterruption": false,
+      "actorAnchor": {
+        "side": 0,
+        "slot": 0
+      }
+    },
+    {
+      "id": "heel-lines-02",
+      "kind": "script",
+      "phrase": "{target}, you had a nice little story for six months. I am the ending nobody reschedules.",
+      "voice": "dialogue",
+      "isInterruption": false,
+      "actorAnchor": {
+        "side": 0,
+        "slot": 0
+      },
+      "targetAnchor": {
+        "side": 1,
+        "slot": 0
+      }
+    },
+    {
+      "id": "heel-lines-03",
+      "kind": "script",
+      "phrase": "Hold the applause. I have heard your hometown pop before, and frankly it was louder in my head.",
+      "voice": "dialogue",
+      "isInterruption": true,
+      "actorAnchor": {
+        "side": 0,
+        "slot": 0
+      },
+      "targetAnchor": {
+        "side": 1,
+        "slot": 0
+      }
+    },
+    {
+      "id": "heel-lines-04",
+      "kind": "script",
+      "phrase": "Win, lose, draw? Check the record. The only thing undefeated around here is my confidence.",
+      "voice": "dialogue",
+      "isInterruption": false,
+      "actorAnchor": {
+        "side": 0,
+        "slot": 0
+      }
+    },
+    {
+      "id": "heel-lines-05",
+      "kind": "script",
+      "phrase": "This company is a machine, {target}, and you are a rounding error in it. I sign the checks. I set the standard.",
+      "voice": "dialogue",
+      "isInterruption": false,
+      "actorAnchor": {
+        "side": 0,
+        "slot": 0
+      },
+      "targetAnchor": {
+        "side": 1,
+        "slot": 0
+      }
+    },
+    {
+      "id": "heel-lines-06",
+      "kind": "script",
+      "phrase": "Corporate does not need another poster. It needs a winner, and winners do not apologize for the process.",
+      "voice": "dialogue",
+      "isInterruption": false,
+      "actorAnchor": {
+        "side": 0,
+        "slot": 0
+      }
+    },
+    {
+      "id": "heel-lines-07",
+      "kind": "script",
+      "phrase": "Your moment was focus-grouped, approved, and quietly cancelled. Mine is a recurring segment.",
+      "voice": "dialogue",
+      "isInterruption": false,
+      "actorAnchor": {
+        "side": 0,
+        "slot": 0
+      }
+    },
+    {
+      "id": "heel-lines-08",
+      "kind": "script",
+      "phrase": "I did not come here to make friends. I came to make the main event make sense again.",
+      "voice": "dialogue",
+      "isInterruption": false,
+      "actorAnchor": {
+        "side": 0,
+        "slot": 0
+      }
+    }
+  ]
+}

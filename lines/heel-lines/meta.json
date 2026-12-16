@@ -1,5 +1,5 @@
 {
-  "title": "WWE Face Lines",
+  "title": "Heel Lines",
   "author": "Dark Magic Studios",
   "version": "1.0.0",
   "releaseDate": "2026-12-16",
@@ -8,8 +8,7 @@
   "legacy": false,
   "featured": false,
   "tags": [
-    "wwe",
-    "face",
+    "heel",
     "promo",
     "lines"
   ],

@@ -4,7 +4,7 @@ A celebrity guest fighter works the red carpet, a real wrestler crashes the inte
 
 - Location: outside · 10 minutes · 2 sides
 - Parts: interview, interruption, confrontation
-- Paired line packs: aew-heel-lines.bblines, tag-team-lines.bblines
+- Paired line packs: heel-lines.bblines, tag-team-lines.bblines
 
 ## Install
 

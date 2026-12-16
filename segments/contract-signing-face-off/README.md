@@ -4,7 +4,7 @@ A table, two chairs and one dangerous clause. The GM announces, both sides talk,
 
 - Location: ring · 12 minutes · 2 sides
 - Parts: announcement, promo, confrontation, fight
-- Paired line packs: wwe-heel-lines.bblines, aew-heel-lines.bblines
+- Paired line packs: heel-lines.bblines
 
 ## Install
 

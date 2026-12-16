@@ -4,7 +4,7 @@ A one-sided farewell speech: no opponent, just the veteran, the spotlight, and a
 
 - Location: ring · 10 minutes · 1 side(s)
 - Parts: announcement, promo, hype
-- Paired line packs: aew-face-lines.bblines, wwe-face-lines.bblines
+- Paired line packs: face-lines.bblines
 
 ## Install
 

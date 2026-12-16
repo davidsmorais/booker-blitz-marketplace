@@ -4,7 +4,7 @@ A cult leader dims the lights and offers a lost fighter a place in the family. T
 
 - Location: ring · 10 minutes · 2 sides
 - Parts: promo, confrontation, promo
-- Paired line packs: wwe-heel-lines.bblines, aew-heel-lines.bblines
+- Paired line packs: heel-lines.bblines
 
 ## Install
 
