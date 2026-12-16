@@ -1,0 +1,60 @@
+{
+  "format": "bblines",
+  "version": 1,
+  "name": "Lucha Lines",
+  "category": "confrontation",
+  "partTypes": [
+    "promo",
+    "confrontation"
+  ],
+  "lines": [
+    {
+      "id": "lucha-lines-01",
+      "kind": "script",
+      "phrase": "This mask is not a costume, {target}. It is my grandfather, my father, and every arena that raised me.",
+      "voice": "dialogue",
+      "isInterruption": false,
+      "actorAnchor": {
+        "side": 0,
+        "slot": 0
+      },
+      "targetAnchor": {
+        "side": 1,
+        "slot": 0
+      }
+    },
+    {
+      "id": "lucha-lines-02",
+      "kind": "script",
+      "phrase": "Rudo, tecnica, whatever you call yourself tonight: honour is the only title defended every single night.",
+      "voice": "dialogue",
+      "isInterruption": false,
+      "actorAnchor": {
+        "side": 0,
+        "slot": 0
+      },
+      "targetAnchor": {
+        "side": 1,
+        "slot": 0
+      }
+    },
+    {
+      "id": "lucha-lines-03",
+      "kind": "script",
+      "phrase": "You fight for applause. I fight for the name stitched above my heart. There is a difference.",
+      "voice": "dialogue",
+      "isInterruption": false,
+      "actorAnchor": {
+        "side": 0,
+        "slot": 0
+      }
+    },
+    {
+      "id": "lucha-lines-04",
+      "kind": "beat",
+      "beatText": "{actor} presses a palm to the mask, then points at {target}. \"La lucha continua.\"",
+      "actorSide": 0,
+      "targetSide": 1
+    }
+  ]
+}

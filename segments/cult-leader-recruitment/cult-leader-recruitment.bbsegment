@@ -1,0 +1,107 @@
+{
+  "format": "bbsegment",
+  "version": 1,
+  "name": "Cult Leader Recruitment",
+  "icon": "flame",
+  "durationMinutes": 10,
+  "location": "ring",
+  "noSides": false,
+  "sideCount": 2,
+  "roleSlots": [
+    {
+      "side": 0,
+      "slot": 0,
+      "role": "speaker"
+    },
+    {
+      "side": 0,
+      "slot": 1,
+      "role": "muscle"
+    },
+    {
+      "side": 1,
+      "slot": 0,
+      "role": "speaker"
+    }
+  ],
+  "parts": [
+    {
+      "type": "promo",
+      "minutes": 4,
+      "order": 0,
+      "targetSide": 1,
+      "beats": [
+        {
+          "text": "The arena lights dim to a single amber pool in the center of the ring. The leader steps into it without a word.",
+          "actorSide": 0,
+          "targetSide": 1
+        }
+      ],
+      "lines": [
+        {
+          "phrase": "I have watched you fight, {target}. Watched you bleed for people who will forget your name by morning.",
+          "side": 0,
+          "slot": 0,
+          "isInterruption": false,
+          "index": 0
+        },
+        {
+          "phrase": "You carry a fire they do not deserve. I can teach you where to point it.",
+          "side": 0,
+          "slot": 0,
+          "isInterruption": false,
+          "index": 1
+        }
+      ]
+    },
+    {
+      "type": "confrontation",
+      "minutes": 3,
+      "order": 1,
+      "targetSide": 0,
+      "lines": [
+        {
+          "phrase": "Keep your sermons. I fight for myself, not for whatever it is you are selling.",
+          "side": 1,
+          "slot": 0,
+          "isInterruption": false,
+          "index": 0
+        }
+      ]
+    },
+    {
+      "type": "promo",
+      "minutes": 3,
+      "order": 2,
+      "targetSide": 1,
+      "beats": [
+        {
+          "text": "The leader lowers to one knee and offers a hand, palm up. The disciple behind him mirrors the pose.",
+          "actorSide": 0,
+          "targetSide": 1
+        }
+      ],
+      "lines": [
+        {
+          "phrase": "One question, {target}. When the lights go down and the crowd goes home, who is left standing beside you?",
+          "side": 0,
+          "slot": 0,
+          "isInterruption": false,
+          "index": 0
+        },
+        {
+          "phrase": "Everything has a price. Kneel, and you will never stand alone again.",
+          "side": 0,
+          "slot": 0,
+          "isInterruption": false,
+          "index": 1
+        }
+      ]
+    }
+  ],
+  "lines": [],
+  "lineFiles": [
+    "wwe-heel-lines.bblines",
+    "aew-heel-lines.bblines"
+  ]
+}

@@ -1,0 +1,72 @@
+{
+  "format": "bbsegment",
+  "version": 1,
+  "name": "Veteran Farewell Promo",
+  "icon": "star",
+  "durationMinutes": 10,
+  "location": "ring",
+  "noSides": true,
+  "sideCount": 1,
+  "roleSlots": [
+    {
+      "side": 0,
+      "slot": 0,
+      "role": "speaker"
+    }
+  ],
+  "parts": [
+    {
+      "type": "announcement",
+      "minutes": 2,
+      "order": 0,
+      "neutralRoles": [
+        "gm"
+      ],
+      "beats": [
+        {
+          "text": "A single spotlight. The veteran removes a wristband, folds it, and sets it in the middle of the ring before speaking."
+        }
+      ]
+    },
+    {
+      "type": "promo",
+      "minutes": 5,
+      "order": 1,
+      "lines": [
+        {
+          "phrase": "I have been carried out of this ring more times than I have walked out of it. Tonight, I walk, and I am done walking.",
+          "side": 0,
+          "slot": 0,
+          "isInterruption": false,
+          "index": 0
+        },
+        {
+          "phrase": "To every rookie who taped their boots in my locker room: the standard is not talent. It is showing up.",
+          "side": 0,
+          "slot": 0,
+          "isInterruption": false,
+          "index": 1
+        }
+      ]
+    },
+    {
+      "type": "hype",
+      "minutes": 3,
+      "order": 2,
+      "lines": [
+        {
+          "phrase": "One last bell, then the boots go in the bag. Thank you for letting me borrow your faith this long.",
+          "side": 0,
+          "slot": 0,
+          "isInterruption": false,
+          "index": 0
+        }
+      ]
+    }
+  ],
+  "lines": [],
+  "lineFiles": [
+    "aew-face-lines.bblines",
+    "wwe-face-lines.bblines"
+  ]
+}

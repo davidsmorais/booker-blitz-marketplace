@@ -1,0 +1,93 @@
+{
+  "format": "bbsegment",
+  "version": 1,
+  "name": "The Turn",
+  "icon": "drama",
+  "durationMinutes": 11,
+  "location": "ring",
+  "noSides": false,
+  "sideCount": 2,
+  "roleSlots": [
+    {
+      "side": 0,
+      "slot": 0,
+      "role": "speaker"
+    },
+    {
+      "side": 0,
+      "slot": 1,
+      "role": "muscle"
+    },
+    {
+      "side": 1,
+      "slot": 0,
+      "role": "speaker"
+    }
+  ],
+  "parts": [
+    {
+      "type": "promo",
+      "minutes": 4,
+      "order": 0,
+      "targetSide": 1,
+      "lines": [
+        {
+          "phrase": "You want an explanation, {target}? I carried your bags for two years. The bags are yours now.",
+          "side": 0,
+          "slot": 0,
+          "isInterruption": false,
+          "index": 0
+        },
+        {
+          "phrase": "Friendship was the audition. I passed, I got bored, I left the cast.",
+          "side": 0,
+          "slot": 0,
+          "isInterruption": false,
+          "index": 1
+        }
+      ]
+    },
+    {
+      "type": "confrontation",
+      "minutes": 4,
+      "order": 1,
+      "targetSide": 0,
+      "lines": [
+        {
+          "phrase": "You call that loyalty? I trusted you with my title shot and you spent it on a handshake.",
+          "side": 1,
+          "slot": 0,
+          "isInterruption": true,
+          "index": 0
+        },
+        {
+          "phrase": "Say it to the crowd, {target}. Tell them whose hand you actually shook.",
+          "side": 0,
+          "slot": 0,
+          "isInterruption": false,
+          "index": 1
+        }
+      ]
+    },
+    {
+      "type": "fight",
+      "minutes": 3,
+      "order": 2,
+      "targetSide": 1,
+      "security": true,
+      "beats": [
+        {
+          "text": "The former partner's muscle steps between them as the speaking stops. Security floods the ring and the rivals are separated at the ropes.",
+          "actorSide": 0,
+          "targetSide": 1
+        }
+      ]
+    }
+  ],
+  "lines": [],
+  "lineFiles": [
+    "wwe-heel-lines.bblines",
+    "aew-heel-lines.bblines",
+    "tag-team-lines.bblines"
+  ]
+}

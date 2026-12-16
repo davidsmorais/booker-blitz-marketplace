@@ -1,0 +1,71 @@
+{
+  "format": "bbsegment",
+  "version": 1,
+  "name": "Backstage Interview Ambush",
+  "icon": "mic",
+  "durationMinutes": 8,
+  "location": "backstage",
+  "noSides": false,
+  "sideCount": 2,
+  "roleSlots": [
+    {
+      "side": 0,
+      "slot": 0,
+      "role": "speaker"
+    },
+    {
+      "side": 1,
+      "slot": 0,
+      "role": "interrupter"
+    }
+  ],
+  "parts": [
+    {
+      "type": "interview",
+      "minutes": 3,
+      "order": 0,
+      "neutralRoles": [
+        "interviewer"
+      ],
+      "beats": [
+        {
+          "text": "A quiet backstage interview, headset on, when a shadow fills the doorway behind the subject. The camera operator drifts closer."
+        }
+      ]
+    },
+    {
+      "type": "interruption",
+      "minutes": 2,
+      "order": 1,
+      "targetSide": 0,
+      "lines": [
+        {
+          "phrase": "Interview later. Answer me now, in front of that camera, or this hallway becomes the main event.",
+          "side": 1,
+          "slot": 0,
+          "isInterruption": true,
+          "index": 0
+        }
+      ]
+    },
+    {
+      "type": "fight",
+      "minutes": 3,
+      "order": 2,
+      "targetSide": 1,
+      "security": true,
+      "beats": [
+        {
+          "text": "The interrupter shoves the subject into a catering table. Crew members pull them apart as the interviewer backs out of frame, still holding the microphone up.",
+          "actorSide": 1,
+          "targetSide": 0
+        }
+      ]
+    }
+  ],
+  "lines": [],
+  "lineFiles": [
+    "wwe-heel-lines.bblines",
+    "aew-heel-lines.bblines"
+  ]
+}

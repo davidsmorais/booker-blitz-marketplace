@@ -1,0 +1,65 @@
+{
+  "format": "bblines",
+  "version": 1,
+  "name": "Tag Team Lines",
+  "category": "pair",
+  "partTypes": [
+    "promo",
+    "hype",
+    "confrontation"
+  ],
+  "lines": [
+    {
+      "id": "tag-team-lines-01",
+      "kind": "script",
+      "phrase": "Me and my partner have ended more title reigns than your best singles run. Two names, one answer.",
+      "voice": "dialogue",
+      "isInterruption": false,
+      "actorAnchor": {
+        "side": 0,
+        "slot": 0
+      },
+      "targetAnchor": {
+        "side": 1,
+        "slot": 0
+      }
+    },
+    {
+      "id": "tag-team-lines-02",
+      "kind": "script",
+      "phrase": "You beat one of us, you beat neither of us. That is the maths of this team, and we did the homework.",
+      "voice": "dialogue",
+      "isInterruption": false,
+      "actorAnchor": {
+        "side": 0,
+        "slot": 1
+      },
+      "targetAnchor": {
+        "side": 1,
+        "slot": 0
+      }
+    },
+    {
+      "id": "tag-team-lines-03",
+      "kind": "script",
+      "phrase": "{target}, bring your partner. Bring your cousin. The double team does not care about attendance.",
+      "voice": "dialogue",
+      "isInterruption": true,
+      "actorAnchor": {
+        "side": 0,
+        "slot": 0
+      },
+      "targetAnchor": {
+        "side": 1,
+        "slot": 0
+      }
+    },
+    {
+      "id": "tag-team-lines-04",
+      "kind": "beat",
+      "beatText": "{actor} tags in fresh while his partner rolls to the floor. \"Fresh legs, same finishing move.\"",
+      "actorSide": 0,
+      "targetSide": 1
+    }
+  ]
+}
