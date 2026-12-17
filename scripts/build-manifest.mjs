@@ -48,6 +48,9 @@ const entryFor = (dir, kind) => {
     imageUrl: `${RAW_ROOT}/${folder}/${slug}/${previewName}`,
     ...(meta.imageSetUrl ? { imageSetUrl: meta.imageSetUrl } : {}),
     ...(meta.imagePackTitle ? { imagePackTitle: meta.imagePackTitle.trim() } : {}),
+    ...(Array.isArray(meta.links) && meta.links.length > 0
+      ? { links: meta.links.map((link) => ({ label: link.label.trim(), url: link.url.trim() })) }
+      : {}),
     ...(payload ? { sha256: sha256(payload), size: payload.length } : {}),
   }
 }

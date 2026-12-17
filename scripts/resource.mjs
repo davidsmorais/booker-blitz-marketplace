@@ -175,6 +175,18 @@ export const validateMeta = (meta) => {
     push(errors, "meta.json imagePackTitle must be a non-empty string up to 120 characters")
   if (meta.downloadUrl !== undefined && (typeof meta.downloadUrl !== "string" || !/^https:\/\//.test(meta.downloadUrl)))
     push(errors, "meta.json downloadUrl must be an https URL")
+  if (meta.links !== undefined) {
+    if (!Array.isArray(meta.links) || meta.links.length === 0 || meta.links.length > 8)
+      push(errors, "meta.json links must be a list of 1 to 8 entries")
+    else
+      meta.links.forEach((link, i) => {
+        if (!isRecord(link)) return push(errors, `meta.json links[${i}] must be an object`)
+        if (typeof link.label !== "string" || link.label.trim().length === 0 || link.label.length > 60)
+          push(errors, `meta.json links[${i}].label must be a non-empty string up to 60 characters`)
+        if (typeof link.url !== "string" || !/^https:\/\//.test(link.url))
+          push(errors, `meta.json links[${i}].url must be an https URL`)
+      })
+  }
   if (meta.verified !== undefined)
     push(errors, "meta.json verified is no longer supported; use featured")
   return errors

@@ -25,6 +25,19 @@
     "license": { "const": "CC-BY-4.0" },
     "downloadUrl": { "type": "string", "pattern": "^https://", "maxLength": 2000 },
     "imageSetUrl": { "type": "string", "minLength": 1, "maxLength": 2000 },
-    "imagePackTitle": { "type": "string", "minLength": 1, "maxLength": 120 }
+    "imagePackTitle": { "type": "string", "minLength": 1, "maxLength": 120 },
+    "links": {
+      "type": "array",
+      "maxItems": 8,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["label", "url"],
+        "properties": {
+          "label": { "type": "string", "minLength": 1, "maxLength": 60 },
+          "url": { "type": "string", "pattern": "^https://", "maxLength": 2000 }
+        }
+      }
+    }
   }
 }
