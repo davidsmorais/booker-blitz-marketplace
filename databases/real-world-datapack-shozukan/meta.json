@@ -1,7 +1,7 @@
 {
   "title": "Real World by Shozukan",
   "author": "Shozukan",
-  "version": "1.0.0",
+  "version": "2.0.0",
   "releaseDate": "2026-11-24",
   "updateDate": "2026-12-17",
   "official": false,
@@ -15,7 +15,7 @@
     "njpw",
     "wwe"
   ],
-  "gameVersion": "0.10.1",
+  "gameVersion": "0.11.0",
   "license": "CC-BY-4.0",
   "downloadUrl": "https://www.mediafire.com/file/lwfi0zbgcw86vu3/Real_World_Nov2026_Shozukan.bbdb/file",
   "imageSetUrl": "https://www.mediafire.com/file/doqfrfek4rcpka4/RWNov26.zip/file?action=check",
