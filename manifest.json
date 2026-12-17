@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-17T19:23:31.700Z",
+  "generatedAt": "2026-12-17T19:29:38.169Z",
   "themes": [
     {
       "title": "Barbed Wire",
@@ -180,7 +180,7 @@
       "title": "Real World by Shozukan",
       "author": "Shozukan",
       "slug": "real-world-datapack-shozukan",
-      "version": "1.0.0",
+      "version": "2.0.0",
       "releaseDate": "2026-11-24",
       "updateDate": "2026-12-17",
       "official": false,
@@ -194,12 +194,12 @@
         "njpw",
         "wwe"
       ],
-      "gameVersion": "0.10.1",
+      "gameVersion": "0.11.0",
       "license": "CC-BY-4.0",
       "readme": "# Real World Datapack - November 2026\n\nA real-world November 2026 snapshot for Booker Blitz.\n\n![preview](preview.jpg)\n\n15 promotions, 9,365 people, 1,200 signed contracts, 8,165 free agents. Built for playing the Monday night wars with real rosters, real staff, and real title / show structures.\n\n[Images 🔻](https://www.mediafire.com/file/doqfrfek4rcpka4/RWNov26.zip/file)\n\n## Stats\n\n- **Promotions:** 15\n- **Wrestlers / personnel:** 9,365\n- **Free agents:** 8,165 (87% of pool)\n- **Contracts:** 1,200\n- **Active:** 1,200 (100% active)\n- **Avg ability:** 47.5 (Median: 40)\n- **In dev:** 75\n- **Retired:** 810\n\n## Contents\n\n- **promotions.json** - 15 promotions, each with weekly shows, PPVs, titles, tag teams and signed staff\n- **wrestlers.json** - 9,365 people: 7,769 wrestlers, 1,200 signed, 8,165 free agents\n- **indies.json** - 10 indies\n- **alliances.json** - 4 alliances\n\n### Roster by promotion\n\n| id | Promotion | Lvl | Signed workers |\n|---:|---|---:|---:|\n| 1 | TNA | 4 | 72 |\n| 2 | WWE | 9 | 176 |\n| 3 | NXT | 4 | 104 |\n| 5 | ROH | 4 | 50 |\n| 21 | AAA | 6 | 53 |\n| 22 | CMLL | 8 | 123 |\n| 23 | AJPW | 6 | 36 |\n| 24 | NJPW | 8 | 76 |\n| 25 | NOAH | 4 | 47 |\n| 26 | Dragongate | 5 | 57 |\n| 37 | DDT | 5 | 49 |\n| 49 | Stardom | 4 | 41 |\n| 58 | BJW | 4 | 61 |\n| 338 | AEW | 6 | 185 |\n| 353 | NWA | 4 | 71 |\n\n### Staff ecosystem - 380 assigned keyStaff slots\n\nOwner 12, GM 7, Booker 11, Writers 36, Interviewer 23, Ring Announcers 36, Commentators 77, Referees 85, Medic Team 20, Scouts 15, Road Agents 42, Trainers 16.\n\nBy personnel type (`wrestler.type`, 9,365 total):\n\nWrestler 7,769, Manager 165, Commentator 159, Interviewer 20, Ring Announcer 48, Referee 320, Writer 433, Businessperson 27, Medic 42, Scout 122, Trainer 268.\n\n## Image sources\n\n**The `.bbdb` embeds no images.** `picture`, `logo` and staff `pic` fields are filenames only (`CM Punk.png`, `WWE_alt1.png`). Download the `RWNov26` image pack from MediaFire (the only image host for this pack), extract it, and point DataStudio's datapack import at the extracted image folder.\n\n- Image host: MediaFire `RWNov26.zip` (same pack as Real World November 2026)\n- Images are not embedded in the `.bbdb`; `picture` and `logo` fields are filenames that resolve against the host.\n\nFound a missing / wrong portrait or logo in the image pack? Report it on the reddit thread so it can get fixed in the next pack update.\n\n## Real names\n\nWrestler, staff and promotion names are real and are used descriptively. No real promotion logo or trademarked artwork is included in this repository.\n",
       "readmeExcerpt": "Real World Datapack - November 2026 A real-world November 2026 snapshot for Booker Blitz. 15 promotions, 9,365 people, 1,200 signed contracts, 8,165 free agents. Built for playing the Monday night wars with real rosters, real staff, and real title / show structures. Stats - Prom…",
       "downloadUrl": "https://www.mediafire.com/file/lwfi0zbgcw86vu3/Real_World_Nov2026_Shozukan.bbdb/file",
-      "imageUrl": "https://raw.githubusercontent.com/davidsmorais/booker-blitz-marketplace/main/databases/real-world-datapack-shozukan/preview.jpg",
+      "imageUrl": "https://raw.githubusercontent.com/davidsmorais/booker-blitz-marketplace/main/databases/real-world-datapack-shozukan/previewDecember26.jpg",
       "imageSetUrl": "https://www.mediafire.com/file/doqfrfek4rcpka4/RWNov26.zip/file?action=check",
       "imagePackTitle": "RWNov26",
       "links": [

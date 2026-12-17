@@ -458,7 +458,8 @@ export const readJson = (filePath) => JSON.parse(readFileSync(filePath, "utf8"))
 export const findPreview = (dir) => {
   const matches = readdirSync(dir).filter((name) => {
     const ext = extname(name).toLowerCase()
-    return name.startsWith("preview.") && IMAGE_EXTS.has(ext)
+    const base = name.slice(0, name.length - ext.length).toLowerCase()
+    return /^preview[a-z0-9-]*$/.test(base) && IMAGE_EXTS.has(ext)
   })
   return matches.length === 1 ? matches[0] : matches
 }
