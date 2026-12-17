@@ -6,7 +6,9 @@ A real-world November 2026 snapshot for Booker Blitz.
 
 15 promotions, 9,365 people, 1,200 signed contracts, 8,165 free agents. Built for playing the Monday night wars with real rosters, real staff, and real title / show structures.
 
-[Images 🔻](https://www.mediafire.com/file/doqfrfek4rcpka4/RWNov26.zip/file)
+[Images — ShozukanImagesPack (December 2026) 🔻](https://www.mediafire.com/file/dsklbn35jspkzgy/ShozukanImagesPack.zip/file)
+
+> Use the December 2026 image pack (`ShozukanImagesPack.zip`) with the December 2026 `.bbdb` update. The older November pack will be missing the new portraits, belts and event logos added since.
 
 ## Stats
 
@@ -56,10 +58,12 @@ Wrestler 7,769, Manager 165, Commentator 159, Interviewer 20, Ring Announcer 48,
 
 ## Image sources
 
-**The `.bbdb` embeds no images.** `picture`, `logo` and staff `pic` fields are filenames only (`CM Punk.png`, `WWE_alt1.png`). Download the `RWNov26` image pack from MediaFire (the only image host for this pack), extract it, and point DataStudio's datapack import at the extracted image folder.
+**The `.bbdb` embeds no images.** `picture`, `logo` and staff `pic` fields are filenames only (`CM Punk.png`, `WWE_alt1.png`). Download the December 2026 image pack — `ShozukanImagesPack.zip` from MediaFire (the only image host for this pack) — extract it, and point DataStudio's datapack import at the extracted image folder.
 
-- Image host: MediaFire `RWNov26.zip` (same pack as Real World November 2026)
-- Images are not embedded in the `.bbdb`; `picture` and `logo` fields are filenames that resolve against the host.
+- Image host: MediaFire `ShozukanImagesPack.zip` (December 2026 pack, matching the December 2026 `.bbdb` filenames)
+- Download: https://www.mediafire.com/file/dsklbn35jspkzgy/ShozukanImagesPack.zip/file
+- Images are not embedded in the `.bbdb`; `picture` and `logo` fields are filenames that resolve against the pack. If portraits or logos show blank, you are probably using the old November pack — grab this one instead.
+- The pack holds people portraits, promotion and event logos, and belt pictures. Keep the extracted folder with your database files so filenames line up.
 
 Found a missing / wrong portrait or logo in the image pack? Report it on the reddit thread so it can get fixed in the next pack update.
 
