@@ -1,0 +1,86 @@
+{
+  "format": "bbmatch",
+  "version": 1,
+  "matchType": {
+    "id": "custom-steel-two-of-three",
+    "source": "custom",
+    "version": 1,
+    "name": "Steel Two Out Of Three",
+    "description": "Two falls inside the cage. Nobody leaves until one side has both.",
+    "baseTypeId": "cage",
+    "format": {
+      "minSides": 2,
+      "defaultSides": 2,
+      "participantsPerSide": {
+        "min": 1,
+        "default": 1
+      },
+      "tornado": false
+    },
+    "rules": {
+      "disqualification": false,
+      "countOut": false,
+      "fallsCountAnywhere": false,
+      "weapons": "none"
+    },
+    "structure": "cage",
+    "phases": [
+      {
+        "id": "fall-1",
+        "label": "First fall",
+        "format": "standard",
+        "winCondition": "pinfall-submission",
+        "entry": {
+          "mode": "all-at-start"
+        },
+        "endsWhen": {
+          "type": "fall"
+        },
+        "carryOver": "everyone"
+      },
+      {
+        "id": "fall-2",
+        "label": "Second fall",
+        "format": "standard",
+        "winCondition": "pinfall-submission",
+        "entry": {
+          "mode": "all-at-start"
+        },
+        "endsWhen": {
+          "type": "fall"
+        },
+        "carryOver": "everyone"
+      },
+      {
+        "id": "fall-3",
+        "label": "Deciding fall",
+        "format": "standard",
+        "winCondition": "pinfall-submission",
+        "entry": {
+          "mode": "all-at-start"
+        },
+        "endsWhen": {
+          "type": "fall"
+        },
+        "carryOver": "everyone"
+      }
+    ],
+    "decision": {
+      "mode": "first-to",
+      "phaseWins": 2
+    },
+    "stats": {
+      "violence": 65,
+      "drawPotential": 75,
+      "extensibility": 80,
+      "injuryRisk": 20,
+      "bladingLikelihood": 35,
+      "defaultSides": 2,
+      "participantsPerSide": 1
+    },
+    "gpHooks": [],
+    "aiBookable": false,
+    "schemaVersion": 1,
+    "icon": "shield"
+  }
+}

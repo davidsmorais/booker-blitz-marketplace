@@ -1,0 +1,17 @@
+{
+  "title": "Pin Then Quit",
+  "author": "Dark Magic Studios",
+  "version": "1.0.0",
+  "releaseDate": "2026-12-17",
+  "updateDate": "2026-12-17",
+  "official": true,
+  "legacy": false,
+  "featured": false,
+  "tags": [
+    "story",
+    "grudge",
+    "i-quit"
+  ],
+  "gameVersion": "0.12.2",
+  "license": "CC-BY-4.0"
+}

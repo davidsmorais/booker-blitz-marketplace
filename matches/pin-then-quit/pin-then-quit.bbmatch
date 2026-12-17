@@ -1,0 +1,72 @@
+{
+  "format": "bbmatch",
+  "version": 1,
+  "matchType": {
+    "id": "custom-pin-then-quit",
+    "source": "custom",
+    "version": 1,
+    "name": "Pin Then Quit",
+    "description": "A wrestling fall first. Win the second by making them say it.",
+    "baseTypeId": "normal",
+    "format": {
+      "minSides": 2,
+      "defaultSides": 2,
+      "participantsPerSide": {
+        "min": 1,
+        "default": 1
+      },
+      "tornado": false
+    },
+    "rules": {
+      "disqualification": false,
+      "countOut": false,
+      "fallsCountAnywhere": false,
+      "weapons": "legal"
+    },
+    "structure": "none",
+    "phases": [
+      {
+        "id": "fall",
+        "label": "The fall",
+        "format": "standard",
+        "winCondition": "pinfall-submission",
+        "entry": {
+          "mode": "all-at-start"
+        },
+        "endsWhen": {
+          "type": "fall"
+        },
+        "carryOver": "everyone"
+      },
+      {
+        "id": "quit",
+        "label": "The last word",
+        "format": "standard",
+        "winCondition": "i-quit",
+        "entry": {
+          "mode": "all-at-start"
+        },
+        "endsWhen": {
+          "type": "fall"
+        },
+        "carryOver": "everyone"
+      }
+    ],
+    "decision": {
+      "mode": "final-phase"
+    },
+    "stats": {
+      "violence": 70,
+      "drawPotential": 70,
+      "extensibility": 70,
+      "injuryRisk": 25,
+      "bladingLikelihood": 40,
+      "defaultSides": 2,
+      "participantsPerSide": 1
+    },
+    "gpHooks": [],
+    "aiBookable": false,
+    "schemaVersion": 1,
+    "icon": "mic"
+  }
+}

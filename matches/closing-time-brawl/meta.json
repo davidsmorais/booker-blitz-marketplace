@@ -1,0 +1,17 @@
+{
+  "title": "Closing Time Brawl",
+  "author": "Dark Magic Studios",
+  "version": "1.0.0",
+  "releaseDate": "2026-12-17",
+  "updateDate": "2026-12-17",
+  "official": true,
+  "legacy": false,
+  "featured": false,
+  "tags": [
+    "hardcore",
+    "brawl",
+    "no-dq"
+  ],
+  "gameVersion": "0.12.2",
+  "license": "CC-BY-4.0"
+}

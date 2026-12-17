@@ -1,0 +1,59 @@
+{
+  "format": "bbmatch",
+  "version": 1,
+  "matchType": {
+    "id": "custom-closing-time-brawl",
+    "source": "custom",
+    "version": 1,
+    "name": "Closing Time Brawl",
+    "description": "Weapons legal, falls count anywhere, and the last one standing wins.",
+    "baseTypeId": "normal",
+    "format": {
+      "minSides": 2,
+      "defaultSides": 2,
+      "participantsPerSide": {
+        "min": 1,
+        "default": 1
+      },
+      "tornado": false
+    },
+    "rules": {
+      "disqualification": false,
+      "countOut": false,
+      "fallsCountAnywhere": true,
+      "weapons": "legal"
+    },
+    "structure": "none",
+    "phases": [
+      {
+        "id": "brawl",
+        "label": "The brawl",
+        "format": "standard",
+        "winCondition": "last-standing",
+        "entry": {
+          "mode": "all-at-start"
+        },
+        "endsWhen": {
+          "type": "fall"
+        },
+        "carryOver": "everyone"
+      }
+    ],
+    "decision": {
+      "mode": "final-phase"
+    },
+    "stats": {
+      "violence": 80,
+      "drawPotential": 60,
+      "extensibility": 55,
+      "injuryRisk": 30,
+      "bladingLikelihood": 55,
+      "defaultSides": 2,
+      "participantsPerSide": 1
+    },
+    "gpHooks": [],
+    "aiBookable": false,
+    "schemaVersion": 1,
+    "icon": "flame"
+  }
+}
