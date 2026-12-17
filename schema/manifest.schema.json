@@ -81,7 +81,20 @@
         "imageSetUrl": { "type": "string" },
         "imagePackTitle": { "type": "string", "minLength": 1 },
         "sha256": { "type": "string" },
-        "size": { "type": "integer", "minimum": 0 }
+        "size": { "type": "integer", "minimum": 0 },
+        "links": {
+          "type": "array",
+          "maxItems": 8,
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": ["label", "url"],
+            "properties": {
+              "label": { "type": "string", "minLength": 1, "maxLength": 60 },
+              "url": { "type": "string", "pattern": "^https://", "maxLength": 2000 }
+            }
+          }
+        }
       }
     }
   }

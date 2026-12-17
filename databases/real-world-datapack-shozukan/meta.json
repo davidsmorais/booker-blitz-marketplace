@@ -3,14 +3,31 @@
   "author": "Shozukan",
   "version": "1.0.0",
   "releaseDate": "2026-11-24",
-  "updateDate": "2026-11-24",
+  "updateDate": "2026-12-17",
   "official": false,
   "legacy": false,
   "featured": true,
-  "tags": ["real-world", "roster", "cross-promotion", "aew", "njpw", "wwe"],
+  "tags": [
+    "real-world",
+    "roster",
+    "cross-promotion",
+    "aew",
+    "njpw",
+    "wwe"
+  ],
   "gameVersion": "0.10.1",
   "license": "CC-BY-4.0",
   "downloadUrl": "https://www.mediafire.com/file/lwfi0zbgcw86vu3/Real_World_Nov2026_Shozukan.bbdb/file",
   "imageSetUrl": "https://www.mediafire.com/file/doqfrfek4rcpka4/RWNov26.zip/file?action=check",
-  "imagePackTitle": "RWNov26"
+  "imagePackTitle": "RWNov26",
+  "links": [
+    {
+      "label": "Dec 2026 update (.bbdb)",
+      "url": "https://www.mediafire.com/file/zsip0n6diz9s5zb/ShozukanRWDec26.bbdb/file"
+    },
+    {
+      "label": "Dec 2026 image pack (.zip)",
+      "url": "https://www.mediafire.com/file/dsklbn35jspkzgy/ShozukanImagesPack.zip/file"
+    }
+  ]
 }
