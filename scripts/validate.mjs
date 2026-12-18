@@ -29,7 +29,9 @@ const changed = changedFiles()
 if (changed) {
   const slugs = new Set(changed.map(resourceSlug).filter(Boolean))
   const outside = changed.filter((file) => !resourceSlug(file))
-  if (outside.length > 0)
+  // Resource pull requests may only touch their one folder. A pull request
+  // with no resource folder at all is a tooling or docs change and is allowed.
+  if (slugs.size > 0 && outside.length > 0)
     errors.push(`Pull request may only touch one resource folder. Other files: ${outside.join(", ")}`)
   if (slugs.size > 1)
     errors.push(`Pull request touches more than one resource: ${[...slugs].join(", ")}`)
