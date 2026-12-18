@@ -51,7 +51,7 @@ const template = (kind) => {
   return { raw, data: JSON.parse(raw) }
 }
 
-for (const kind of ["match", "segment", "line"]) {
+for (const kind of ["match", "segment", "line", "arena"]) {
   const { raw, data } = template(kind)
   assert.deepEqual(validatePayload(kind, data, raw), [], `${kind} template payload`)
   console.log(`${kind} template payload: passed`)
@@ -74,6 +74,8 @@ expectPayloadError("segment part minutes", "segment", (d) => ({ ...d, parts: [{ 
 expectPayloadError("segment unsafe line file", "segment", (d) => ({ ...d, lineFiles: ["../evil.bblines"] }), "Unsafe line file reference")
 expectPayloadError("match missing matchType", "match", (d) => ({ format: d.format, version: d.version }), "matchType object")
 expectPayloadError("match ai bookable", "match", (d) => ({ ...d, matchType: { ...d.matchType, aiBookable: true } }), "aiBookable must be false")
+expectPayloadError("arena pack not an array", "arena", (d) => ({ arenas: d }), "JSON array of arena objects")
+expectPayloadError("arena duplicate id", "arena", (d) => [d[0], d[0]], "Duplicate arena id")
 
 const expectFail = (label, dir) => {
   const result = spawnSync(process.execPath, [validate, dir], { encoding: "utf8" })

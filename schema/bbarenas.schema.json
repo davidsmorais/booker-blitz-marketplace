@@ -1,0 +1,56 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/davidsmorais/booker-blitz-marketplace/raw/main/schema/bbarenas.schema.json",
+  "title": "Arena pack (.bbarenas)",
+  "description": "Arena pack file. Same JSON shape as the game's datapacks/arenas.json: an array of Arena records (src/types/game.ts). The game fills missing fields except id and name. No embedded images; image is a bare filename. File cap is 8 MB, matching the game.",
+  "type": "array",
+  "minItems": 1,
+  "items": { "$ref": "#/$defs/arena" },
+  "$defs": {
+    "arena": {
+      "type": "object",
+      "required": ["id", "name"],
+      "properties": {
+        "id": { "type": "string", "minLength": 1 },
+        "name": { "type": "string", "minLength": 1 },
+        "description": { "type": "string" },
+        "image": { "type": "string", "description": "Bare filename, never a URL or data: URI" },
+        "cost": { "type": "number", "minimum": 0 },
+        "capacity": { "type": "number", "minimum": 0 },
+        "maintenanceCost": { "type": "number", "minimum": 0 },
+        "setupFee": { "type": "number", "minimum": 0 },
+        "sponsorAppeal": { "type": "number" },
+        "location": {
+          "type": "object",
+          "properties": {
+            "city": { "type": "string" },
+            "country": { "type": "string" }
+          }
+        },
+        "bonusMatchTypes": { "type": "array", "items": { "type": "string" } },
+        "bannedMatchTypes": { "type": "array", "items": { "type": "string" } },
+        "hazardZones": { "type": "array", "items": { "type": "string" } },
+        "riskFactor": { "type": "number", "minimum": 0, "maximum": 100 },
+        "styleAffinity": {
+          "type": "array",
+          "items": {
+            "enum": ["technical", "high flyer", "powerhouse", "striker", "submission", "hardcore", "all rounder", "comedy"]
+          }
+        },
+        "lightingProfile": { "enum": ["dramatic", "flat", "neon"] },
+        "entranceVariants": { "type": "array", "items": { "type": "string" } },
+        "ownedBy": { "type": "integer" },
+        "base": {
+          "enum": [
+            "Angola", "Argentina", "Australia", "Austria", "Belarus", "Belgium", "Brazil", "Canada",
+            "Celebrity", "Chile", "China", "Croatia", "Czechia", "Denmark", "Egypt", "Europe", "France",
+            "Germany", "Greece", "Hungary", "India", "Iran", "Ireland", "Italy", "Japan", "Lithuania",
+            "Mexico", "Mongolia", "Netherlands", "New Zealand", "Nigeria", "Norway", "Other", "Peru",
+            "Philippines", "Poland", "Portugal", "Russia", "Samoa", "Senegal", "South Africa",
+            "South Korea", "Spain", "Sweden", "Switzerland", "Turkey", "UAE", "UK", "USA"
+          ]
+        }
+      }
+    }
+  }
+}

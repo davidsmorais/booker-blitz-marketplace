@@ -1,0 +1,16 @@
+[
+  {
+    "id": "example-arena",
+    "name": "Example Arena",
+    "description": "Your first venue. The game fills in missing fields on import, but id and name are required and ids must be unique.",
+    "image": "example-arena.png",
+    "cost": 50000,
+    "capacity": 10000,
+    "location": {
+      "city": "Your City",
+      "country": "USA"
+    },
+    "lightingProfile": "dramatic",
+    "base": "USA"
+  }
+]
