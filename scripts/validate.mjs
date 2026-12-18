@@ -20,7 +20,8 @@ const changedFiles = () => {
 
 const resourceSlug = (file) => {
   const match = file.match(new RegExp(`^(${KIND_FOLDERS.join("|")})/([^/]+)/`))
-  return match ? `${match[1]}/${match[2]}` : null
+  if (!match || match[2].startsWith("_")) return null
+  return `${match[1]}/${match[2]}`
 }
 
 const errors = []
