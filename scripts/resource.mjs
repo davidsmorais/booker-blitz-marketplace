@@ -17,6 +17,7 @@ export const githubHeaders = () => {
 export const MAX_IMAGE_BYTES = 512 * 1024
 export const MAX_BBDB_BYTES = 16 * 1024 * 1024
 export const MAX_BBTHEME_BYTES = 8 * 1024 * 1024
+export const MAX_BBARENAS_BYTES = 8 * 1024 * 1024
 export const MAX_BBMATCH_BYTES = 1024 * 1024
 export const MAX_BBSEGMENT_BYTES = 8 * 1024 * 1024
 export const MAX_BBLINES_BYTES = 2 * 1024 * 1024
@@ -28,6 +29,7 @@ export const KINDS = {
   match: { folder: "matches", ext: "bbmatch", cap: MAX_BBMATCH_BYTES },
   segment: { folder: "segments", ext: "bbsegment", cap: MAX_BBSEGMENT_BYTES },
   line: { folder: "lines", ext: "bblines", cap: MAX_BBLINES_BYTES },
+  arena: { folder: "arenas", ext: "bbarenas", cap: MAX_BBARENAS_BYTES },
 }
 export const KIND_FOLDERS = Object.values(KINDS).map((kind) => kind.folder)
 export const MAX_README_CHARS = 12_000
@@ -51,6 +53,16 @@ export const BBDB_ARRAY_FILES = [
   "alliances.json",
 ]
 export const BBDB_OBJECT_FILES = ["save_meta.json", "datapack.json"]
+
+export const ARENA_BASES = [
+  "Angola", "Argentina", "Australia", "Austria", "Belarus", "Belgium", "Brazil", "Canada",
+  "Celebrity", "Chile", "China", "Croatia", "Czechia", "Denmark", "Egypt", "Europe", "France",
+  "Germany", "Greece", "Hungary", "India", "Iran", "Ireland", "Italy", "Japan", "Lithuania",
+  "Mexico", "Mongolia", "Netherlands", "New Zealand", "Nigeria", "Norway", "Other", "Peru",
+  "Philippines", "Poland", "Portugal", "Russia", "Samoa", "Senegal", "South Africa",
+  "South Korea", "Spain", "Sweden", "Switzerland", "Turkey", "UAE", "UK", "USA",
+]
+export const ARENA_LIGHTING = ["dramatic", "flat", "neon"]
 export const LINE_CATEGORIES = ["solo", "pair", "neutral", "gimmick", "confrontation", "group"]
 export const GIMMICK_TYPES = [
   "monster",
@@ -448,9 +460,37 @@ export const validatePayload = (kind, data, raw) => {
       return validateSegmentPayload(data)
     case "line":
       return validateLinesPayload(data)
+    case "arena":
+      return validateArenaPackPayload(data, raw)
     default:
       return [`Unknown resource kind: ${kind}`]
   }
+}
+
+export const validateArenaPackPayload = (data, rawText) => {
+  const errors = []
+  if (rawText.includes("data:image/"))
+    push(errors, "Arena pack must not embed images. Host them elsewhere and name the hosts in the README")
+  if (!Array.isArray(data)) return ["Arena pack must be a JSON array of arena objects", ...errors]
+  if (data.length === 0) push(errors, "Arena pack is empty")
+  const ids = new Set()
+  data.forEach((entry, index) => {
+    if (!isRecord(entry)) {
+      push(errors, `Arena at index ${index} must be an object`)
+      return
+    }
+    if (typeof entry.id !== "string" || entry.id.trim().length === 0)
+      push(errors, `Arena at index ${index} needs a non-empty id`)
+    else if (ids.has(entry.id)) push(errors, `Duplicate arena id "${entry.id}"`)
+    else ids.add(entry.id)
+    if (typeof entry.name !== "string" || entry.name.trim().length === 0)
+      push(errors, `Arena at index ${index} needs a non-empty name`)
+    if (entry.lightingProfile !== undefined && !ARENA_LIGHTING.includes(entry.lightingProfile))
+      push(errors, `Arena ${entry.id ?? index} has an invalid lightingProfile`)
+    if (entry.base !== undefined && !ARENA_BASES.includes(entry.base))
+      push(errors, `Arena ${entry.id ?? index} has an invalid base`)
+  })
+  return errors
 }
 
 export const readJson = (filePath) => JSON.parse(readFileSync(filePath, "utf8"))

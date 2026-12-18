@@ -1,0 +1,13 @@
+{
+  "title": "Your arena pack title",
+  "author": "Your name",
+  "version": "1.0.0",
+  "releaseDate": "2026-12-18",
+  "updateDate": "2026-12-18",
+  "official": false,
+  "legacy": false,
+  "featured": false,
+  "tags": ["starter"],
+  "gameVersion": "0.12.2",
+  "license": "CC-BY-4.0"
+}

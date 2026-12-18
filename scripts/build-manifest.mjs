@@ -117,6 +117,7 @@ const databases = entriesFor("database")
 const matches = entriesFor("match")
 const segments = entriesFor("segment")
 const lines = entriesFor("line")
+const arenas = entriesFor("arena")
 const datastudio = await fetchDatastudio()
 
 const manifest = {
@@ -127,8 +128,9 @@ const manifest = {
   matches,
   segments,
   lines,
+  arenas,
   datastudio,
 }
 
 writeFileSync(join(root, "manifest.json"), `${JSON.stringify(manifest, null, 2)}\n`)
-console.log(`[manifest] ${themes.length} theme(s), ${databases.length} database(s), ${matches.length} match(es), ${segments.length} segment(s), ${lines.length} line set(s), ${datastudio.assets.length} installer(s)`)
+console.log(`[manifest] ${themes.length} theme(s), ${databases.length} database(s), ${matches.length} match(es), ${segments.length} segment(s), ${lines.length} line set(s), ${arenas.length} arena pack(s), ${datastudio.assets.length} installer(s)`)
