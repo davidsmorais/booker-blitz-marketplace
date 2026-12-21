@@ -1,0 +1,18 @@
+{
+  "title": "Real World Arenas Pack",
+  "author": "Dark Magic Studios",
+  "version": "1.0.0",
+  "releaseDate": "2026-12-18",
+  "updateDate": "2026-12-18",
+  "official": true,
+  "legacy": false,
+  "featured": false,
+  "tags": [
+    "real-world",
+    "arenas",
+    "venues",
+    "arena-pack"
+  ],
+  "gameVersion": "0.12.2",
+  "license": "CC-BY-4.0"
+}
