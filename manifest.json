@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-17T19:40:06.124Z",
+  "generatedAt": "2026-12-22T16:28:32.994Z",
   "themes": [
     {
       "title": "Barbed Wire",
@@ -718,36 +718,63 @@
       "size": 1494
     }
   ],
+  "arenas": [
+    {
+      "title": "Real World Arenas Pack",
+      "author": "Dark Magic Studios",
+      "slug": "real-world-arenas",
+      "version": "1.0.0",
+      "releaseDate": "2026-12-18",
+      "updateDate": "2026-12-18",
+      "official": true,
+      "legacy": false,
+      "featured": false,
+      "tags": [
+        "real-world",
+        "arenas",
+        "venues",
+        "arena-pack"
+      ],
+      "gameVersion": "0.12.2",
+      "license": "CC-BY-4.0",
+      "readme": "# Real World Arenas Pack\n\n200 real-world wrestling venues for Booker Blitz, from the Melbourne Cricket Ground (100,000) down to Shin-Kiba 1st RING (500). Every entry has its real name, city, country, capacity, and a rental cost taken from the source list. Setup fee and monthly upkeep are derived from the rental cost the same way the game derives them.\n\nThis is an arena pack (`.bbarenas`), not a database. It contains venues only: no wrestlers, promotions, or contracts, so loading it never touches a roster.\n\n## Contents\n\n| Region | Venues |\n| --- | --- |\n| United States | 100 |\n| United Kingdom | 25 |\n| Continental Europe | 25 |\n| Japan | 20 |\n| Mexico, Central & South America | 15 |\n| Australia | 15 |\n| **Total** | **200** |\n\nThe US list runs from Madison Square Garden, Crypto.com Arena, and AT&T Stadium down through the classic indie rooms: 2300 Arena, Hammerstein Ballroom, and the Elks Lodge in Queens. Europe covers Wembley-scale buildings down to wXw's Turbinenhalle in Oberhausen and OTT's National Stadium in Dublin. Japan is the full puroresu circuit, Tokyo Dome to Shinjuku FACE.\n\n## How to use it\n\n- **In the game:** Settings → Data → Arenas Pack, and pick `real-world-arenas.bbarenas`. Import asks merge or replace, so you can add these venues to the bundled arenas rather than wiping them. New games then seed from the pack.\n- **Or at new game:** New Game → Arenas → Load, pick the same file, and edit the draft list before you start.\n\n## Images\n\n**No images are inside the `.bbarenas` or this folder, and no arena photographs are hosted by this pack.** Each arena's `image` field is just a filename (for example `madison-square-garden.jpg`). The game looks for that file in your datapack images folder under `arenas/`, and shows the built-in placeholder arena picture when a file is missing.\n\nReal venue photos were checked while building this pack, but they are not bundled: they carry their photographers' copyright and show trademarked signage, so the marketplace rules keep them out of git. If you want photos, drop your own copies named after the `image` filenames into your `arenas/` images folder. The preview image in this folder is original art made for the pack.\n\n## Notes\n\n- Arthur Ashe Stadium is listed at 14,000: its 23,700 tennis capacity is normally tarped down to roughly 10k-14k for wrestling.\n- Cities for the smaller halls were verified individually (Daily's Place in Jacksonville, Tsongas Center in Lowell, Eagles Ballroom in Milwaukee, Casa Loma Ballroom in St. Louis, The Odeon in Cleveland, and the rest of the indie rooms).\n- Venue names are used descriptively. No real promotion logos or trademarked artwork are included.\n",
+      "readmeExcerpt": "Real World Arenas Pack 200 real-world wrestling venues for Booker Blitz, from the Melbourne Cricket Ground (100,000) down to Shin-Kiba 1st RING (500). Every entry has its real name, city, country, capacity, and a rental cost taken from the source list. Setup fee and monthly upke…",
+      "downloadUrl": "https://raw.githubusercontent.com/davidsmorais/booker-blitz-marketplace/main/arenas/real-world-arenas/real-world-arenas.bbarenas",
+      "imageUrl": "https://raw.githubusercontent.com/davidsmorais/booker-blitz-marketplace/main/arenas/real-world-arenas/preview.jpg",
+      "sha256": "865fc85a7843f69272eda8865147389447e8e1299e3b77e0a98dd3ee9a6982a0",
+      "size": 149806
+    }
+  ],
   "datastudio": {
-    "version": "2.1.0",
-    "date": "2026-12-16T14:01:31Z",
+    "version": "2.2.0",
+    "date": "2026-12-18T19:08:18Z",
     "assets": [
       {
-        "name": "Booker-Blitz-Datastudio-2.1.0-linux-x86_64.AppImage",
-        "url": "https://github.com/davidsmorais/booker-blitz-marketplace/releases/download/datastudio-v2.1.0/Booker-Blitz-Datastudio-2.1.0-linux-x86_64.AppImage",
+        "name": "Booker-Blitz-Datastudio-2.2.0-linux-x86_64.AppImage",
+        "url": "https://github.com/davidsmorais/booker-blitz-marketplace/releases/download/datastudio-v2.2.0/Booker-Blitz-Datastudio-2.2.0-linux-x86_64.AppImage",
         "sha256": null,
-        "size": 829043495,
+        "size": 829462368,
         "os": "linux"
       },
       {
-        "name": "Booker-Blitz-Datastudio-2.1.0-mac-arm64.dmg",
-        "url": "https://github.com/davidsmorais/booker-blitz-marketplace/releases/download/datastudio-v2.1.0/Booker-Blitz-Datastudio-2.1.0-mac-arm64.dmg",
+        "name": "Booker-Blitz-Datastudio-2.2.0-mac-arm64.dmg",
+        "url": "https://github.com/davidsmorais/booker-blitz-marketplace/releases/download/datastudio-v2.2.0/Booker-Blitz-Datastudio-2.2.0-mac-arm64.dmg",
         "sha256": null,
-        "size": 827653126,
+        "size": 828271903,
         "os": "mac"
       },
       {
-        "name": "Booker-Blitz-Datastudio-2.1.0-mac-x64.dmg",
-        "url": "https://github.com/davidsmorais/booker-blitz-marketplace/releases/download/datastudio-v2.1.0/Booker-Blitz-Datastudio-2.1.0-mac-x64.dmg",
+        "name": "Booker-Blitz-Datastudio-2.2.0-mac-x64.dmg",
+        "url": "https://github.com/davidsmorais/booker-blitz-marketplace/releases/download/datastudio-v2.2.0/Booker-Blitz-Datastudio-2.2.0-mac-x64.dmg",
         "sha256": null,
-        "size": 833484166,
+        "size": 834128270,
         "os": "mac"
       },
       {
-        "name": "Booker-Blitz-Datastudio-2.1.0-win-x64.exe",
-        "url": "https://github.com/davidsmorais/booker-blitz-marketplace/releases/download/datastudio-v2.1.0/Booker-Blitz-Datastudio-2.1.0-win-x64.exe",
+        "name": "Booker-Blitz-Datastudio-2.2.0-win-x64.exe",
+        "url": "https://github.com/davidsmorais/booker-blitz-marketplace/releases/download/datastudio-v2.2.0/Booker-Blitz-Datastudio-2.2.0-win-x64.exe",
         "sha256": null,
-        "size": 807078802,
+        "size": 807400239,
         "os": "windows"
       }
     ]
