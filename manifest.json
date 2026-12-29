@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-22T16:28:32.994Z",
+  "generatedAt": "2026-12-29T16:29:31.859Z",
   "themes": [
     {
       "title": "Barbed Wire",
@@ -746,35 +746,35 @@
     }
   ],
   "datastudio": {
-    "version": "2.2.0",
-    "date": "2026-12-18T19:08:18Z",
+    "version": "2.2.1",
+    "date": "2026-12-29T16:10:05Z",
     "assets": [
       {
-        "name": "Booker-Blitz-Datastudio-2.2.0-linux-x86_64.AppImage",
-        "url": "https://github.com/davidsmorais/booker-blitz-marketplace/releases/download/datastudio-v2.2.0/Booker-Blitz-Datastudio-2.2.0-linux-x86_64.AppImage",
+        "name": "Booker-Blitz-Datastudio-2.2.1-linux-x86_64.AppImage",
+        "url": "https://github.com/davidsmorais/booker-blitz-marketplace/releases/download/datastudio-v2.2.1/Booker-Blitz-Datastudio-2.2.1-linux-x86_64.AppImage",
         "sha256": null,
-        "size": 829462368,
+        "size": 829466475,
         "os": "linux"
       },
       {
-        "name": "Booker-Blitz-Datastudio-2.2.0-mac-arm64.dmg",
-        "url": "https://github.com/davidsmorais/booker-blitz-marketplace/releases/download/datastudio-v2.2.0/Booker-Blitz-Datastudio-2.2.0-mac-arm64.dmg",
+        "name": "Booker-Blitz-Datastudio-2.2.1-mac-arm64.dmg",
+        "url": "https://github.com/davidsmorais/booker-blitz-marketplace/releases/download/datastudio-v2.2.1/Booker-Blitz-Datastudio-2.2.1-mac-arm64.dmg",
         "sha256": null,
-        "size": 828271903,
+        "size": 828284747,
         "os": "mac"
       },
       {
-        "name": "Booker-Blitz-Datastudio-2.2.0-mac-x64.dmg",
-        "url": "https://github.com/davidsmorais/booker-blitz-marketplace/releases/download/datastudio-v2.2.0/Booker-Blitz-Datastudio-2.2.0-mac-x64.dmg",
+        "name": "Booker-Blitz-Datastudio-2.2.1-mac-x64.dmg",
+        "url": "https://github.com/davidsmorais/booker-blitz-marketplace/releases/download/datastudio-v2.2.1/Booker-Blitz-Datastudio-2.2.1-mac-x64.dmg",
         "sha256": null,
-        "size": 834128270,
+        "size": 834153340,
         "os": "mac"
       },
       {
-        "name": "Booker-Blitz-Datastudio-2.2.0-win-x64.exe",
-        "url": "https://github.com/davidsmorais/booker-blitz-marketplace/releases/download/datastudio-v2.2.0/Booker-Blitz-Datastudio-2.2.0-win-x64.exe",
+        "name": "Booker-Blitz-Datastudio-2.2.1-win-x64.exe",
+        "url": "https://github.com/davidsmorais/booker-blitz-marketplace/releases/download/datastudio-v2.2.1/Booker-Blitz-Datastudio-2.2.1-win-x64.exe",
         "sha256": null,
-        "size": 807400239,
+        "size": 807412887,
         "os": "windows"
       }
     ]
